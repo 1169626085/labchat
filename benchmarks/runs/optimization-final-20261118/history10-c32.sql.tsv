@@ -1,0 +1,4 @@
+62342	10.718058535	1.858944	623770	623770	SELECT `message_id` , MAX ( `delivered_at` IS NOT NULL ) , MAX ( `read_at` IS NOT NULL ) FROM `lc_deliveries` WHERE `message_id` IN (...) GROUP BY `message_id` 
+62255	10.278934104	1.977975	623010	623010	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? ORDER BY ID DESC LIMIT ? 
+62282	7.124580084	2.060031	62341	62339	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+62372	7.017565483	2.048963	62408	62404	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (?)

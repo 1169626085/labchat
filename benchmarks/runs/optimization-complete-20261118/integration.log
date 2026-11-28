@@ -1,0 +1,34 @@
+▶ avatars: actual upload, authorization, publication, replacement and cleanup
+  ✔ rejects unauthenticated, fake images, SVG and oversized input (25.042724ms)
+  ✔ stores a square image and publishes it in profiles with authenticated access (44.392854ms)
+  ✔ prevents taking another avatar, discarding it, or attaching it to a chat (15.056949ms)
+  ✔ expired-upload cleanup preserves the current avatar (19.415663ms)
+  ✔ replacement and removal delete retired files and restore the default (40.310427ms)
+✔ avatars: actual upload, authorization, publication, replacement and cleanup (686.569511ms)
+▶ concurrent writes and materialized unread state
+  ✔ duplicate sends and overlapping read acknowledgements count once (115.593057ms)
+  ✔ an invalid acknowledgement batch changes no delivery or counter (19.769329ms)
+  ✔ one malformed send does not roll back valid messages in its batch (25.621965ms)
+  ✔ pagination includes empty conversations and group rejoin resets the visible boundary (113.831785ms)
+  ✔ SQL collation aliases preserve idempotency without failing the whole batch (159.989001ms)
+  ✔ read acknowledgements racing with leave/rejoin preserve the new membership (197.909442ms)
+✔ concurrent writes and materialized unread state (1158.545013ms)
+▶ platform: real MySQL + Redis + gateway end-to-end
+  ✔ shared username namespace and verified registration (120.497319ms)
+  ✔ shared email requires username login and six-character passwords work (656.326883ms)
+  ✔ friendship gate, dual approval and single-owner atomic claim (267.441159ms)
+  ✔ persistent IDs, idempotency, push/poll parity and explicit receipts (122.603988ms)
+  ✔ a retried friend request gets a new identity and stale approval cannot accept it (26.416382ms)
+  ✔ long-message pagination stays within the protocol frame and unread survives reconnect (308.057402ms)
+  ✔ group discovery, approval, history, references and files respect join boundary (129.274567ms)
+Integration account prefix: tmwm6nd01
+  ✔ new login revokes HTTP and live connection; owner operations retain plugin login (384.388793ms)
+✔ platform: real MySQL + Redis + gateway end-to-end (2998.458553ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5003.652961

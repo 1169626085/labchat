@@ -1,0 +1,14 @@
+212	0.713774366	0	0	0	COMMIT 
+3360	0.597875464	0.132557	3368	3368	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+3388	0.234522539	0.045587	3388	3388	SELECT `message_id` , MAX ( `delivered_at` IS NOT NULL ) , MAX ( `read_at` IS NOT NULL ) FROM `lc_deliveries` WHERE `message_id` IN (?) GROUP BY `message_id` 
+3388	0.204506534	0.059521	3388	3388	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (?) 
+1694	0.176998931	0.032404	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) 
+1694	0.14091511	0.037771	0	0	INSERT INTO `lc_conversation_state` ( `user_id` , `conversation` , `last_message_id` , `unread` ) VALUES (...) /* , ... */ ON DUPLICATE KEY UPDATE `last_message_id` = `GREATEST` ( `last_message_id` , VALUES ( `last_message_id` ) ) , `unread` = `unread` + VALUES ( `unread` ) 
+1694	0.106623839	0.026522	1694	1694	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ID = ? 
+1694	0.105652307	0.027595	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+1694	0.087245509	0.020692	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) 
+1694	0.082011115	0.020401	1694	1694	SELECT ID FROM `lc_accounts` WHERE ID = ? FOR UPDATE 
+1694	0.078930202	0.017857	1694	1694	SELECT ? FROM `lc_friends` WHERE `low_id` = ? AND `high_id` = ? 
+1694	0.037476137	0	0	0	SAVEPOINT `message_item` 
+212	0.012287424	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+212	0.004262814	0	0	0	START TRANSACTION

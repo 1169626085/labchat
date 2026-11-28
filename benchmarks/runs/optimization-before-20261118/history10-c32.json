@@ -1,0 +1,179 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-oikqlmgh/platform-default.json",
+  "transport": "tcp",
+  "scenario": "history",
+  "concurrency": 32,
+  "seconds": 8,
+  "history_limit": 10,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 8.054371154,
+  "requests": 16148,
+  "successful_requests": 16148,
+  "failed_requests": 0,
+  "success_qps": 2004.874085294729,
+  "failure_rate": 0,
+  "latency": {
+    "count": 16148,
+    "p50_ms": 15.743,
+    "p95_ms": 17.237,
+    "p99_ms": 18.56,
+    "max_ms": 58.35627900000054,
+    "mean_ms": 15.901582511084994
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "history_private": {
+      "count": 16148,
+      "p50_ms": 15.743,
+      "p95_ms": 17.237,
+      "p99_ms": 18.56,
+      "max_ms": 58.35627900000054,
+      "mean_ms": 15.901582511084994
+    }
+  },
+  "errors": {},
+  "sent_messages": 0,
+  "message_qps": 0,
+  "message_events": 0,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.2797123396630599,
+  "client_eventloop_p99_ms": 10.985471,
+  "client_rss_mib": 106.53125,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 5.3061,
+      "peak_rss_mib": 239.16796875
+    },
+    "redis": {
+      "cpu_cores": 0.0012,
+      "peak_rss_mib": 13.50390625
+    },
+    "server": {
+      "cpu_cores": 3.0798,
+      "peak_rss_mib": 17.02734375
+    },
+    "gateway": {
+      "cpu_cores": 0.0037,
+      "peak_rss_mib": 120.2734375
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "1340700": 0.01,
+    "1340701": 0.09,
+    "1340702": 0.09,
+    "1340703": 0.09,
+    "1340704": 0.09,
+    "1340705": 0.09,
+    "1340706": 0.09,
+    "1340707": 0.09,
+    "1340708": 0.09,
+    "1340709": 0.09,
+    "1340710": 0.09,
+    "1340711": 0.09,
+    "1340712": 0.09,
+    "1340713": 0.41,
+    "1340714": 0.2,
+    "1340715": 0.1,
+    "1340716": 0.09,
+    "1340717": 0.09,
+    "1340718": 0.1,
+    "1340719": 0.08,
+    "1340720": 0.09,
+    "1340721": 0.09,
+    "1340722": 0.09,
+    "1340723": 0.09,
+    "1340724": 0.1,
+    "1340725": 0.09,
+    "1340726": 0.09,
+    "1340727": 0.41,
+    "1340728": 0.2,
+    "1340735": 0.0,
+    "1340736": 2.61,
+    "1340737": 2.61,
+    "1340738": 2.62,
+    "1340739": 2.62,
+    "1340740": 2.62,
+    "1340741": 2.61,
+    "1340742": 2.61,
+    "1340743": 2.62
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 78,
+    "futex_do_wait": 1922,
+    "0": 333,
+    "io_cqring_wait": 146,
+    "do_wait_intr_irq": 148,
+    "poll_schedule_timeout.constprop.0": 337
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 189633026,
+    "Com_commit": 0,
+    "Com_insert": 0,
+    "Com_rollback": 16148,
+    "Com_select": 355256,
+    "Com_update": 0,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 0,
+    "Innodb_row_lock_waits": 0,
+    "Questions": 403702,
+    "Threads_running": 0
+  },
+  "persisted_messages": 0,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_sampled_peaks": {
+    "active": 0,
+    "queued": 0
+  },
+  "health_sampling_errors": [],
+  "batch_checkpoint": {
+    "batches": 600,
+    "messages": 600,
+    "max_batch": 1
+  },
+  "server_configuration_label": "default"
+}

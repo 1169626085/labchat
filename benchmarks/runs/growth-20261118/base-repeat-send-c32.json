@@ -1,0 +1,178 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-qw7qv8n5/platform-base-repeat.json",
+  "transport": "tcp",
+  "scenario": "send",
+  "concurrency": 32,
+  "seconds": 8,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 8.055897466000001,
+  "requests": 3639,
+  "successful_requests": 3639,
+  "failed_requests": 0,
+  "success_qps": 451.7187582585847,
+  "failure_rate": 0,
+  "latency": {
+    "count": 3639,
+    "p50_ms": 72.371,
+    "p95_ms": 92.206,
+    "p99_ms": 99.955,
+    "max_ms": 115.96804500000007,
+    "mean_ms": 70.61894953503729
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "send_private": {
+      "count": 3639,
+      "p50_ms": 72.371,
+      "p95_ms": 92.206,
+      "p99_ms": 99.955,
+      "max_ms": 115.96804500000007,
+      "mean_ms": 70.61894953503729
+    }
+  },
+  "errors": {},
+  "sent_messages": 3639,
+  "message_qps": 451.7187582585847,
+  "message_events": 3639,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.06166327241583588,
+  "client_eventloop_p99_ms": 10.780671,
+  "client_rss_mib": 72.88671875,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 0.4353,
+      "peak_rss_mib": 268.90234375
+    },
+    "redis": {
+      "cpu_cores": 0.0012,
+      "peak_rss_mib": 13.59765625
+    },
+    "server": {
+      "cpu_cores": 0.3448,
+      "peak_rss_mib": 16.51171875
+    },
+    "gateway": {
+      "cpu_cores": 0.0037,
+      "peak_rss_mib": 118.86328125
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "1333756": 0.0,
+    "1333757": 0.03,
+    "1333758": 0.02,
+    "1333759": 0.03,
+    "1333760": 0.02,
+    "1333761": 0.03,
+    "1333762": 0.02,
+    "1333763": 0.03,
+    "1333764": 0.03,
+    "1333765": 0.03,
+    "1333766": 0.02,
+    "1333767": 0.02,
+    "1333768": 0.02,
+    "1333769": 0.13,
+    "1333770": 0.1,
+    "1333771": 0.03,
+    "1333772": 0.02,
+    "1333773": 0.02,
+    "1333774": 0.03,
+    "1333775": 0.03,
+    "1333776": 0.03,
+    "1333777": 0.03,
+    "1333778": 0.03,
+    "1333779": 0.03,
+    "1333780": 0.03,
+    "1333781": 0.03,
+    "1333782": 0.03,
+    "1333783": 0.11,
+    "1333784": 0.09,
+    "1333793": 1.14,
+    "1333794": 0.05,
+    "1333795": 0.06,
+    "1333796": 0.06,
+    "1333797": 0.07,
+    "1333798": 0.06,
+    "1333799": 0.06,
+    "1333800": 0.06,
+    "1333801": 0.05
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 79,
+    "futex_do_wait": 2528,
+    "io_cqring_wait": 155,
+    "do_wait_intr_irq": 156,
+    "poll_schedule_timeout.constprop.0": 35,
+    "0": 49
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 16036771,
+    "Com_commit": 455,
+    "Com_insert": 7278,
+    "Com_rollback": 0,
+    "Com_select": 36390,
+    "Com_update": 0,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 0,
+    "Innodb_row_lock_waits": 0,
+    "Questions": 48674,
+    "Threads_running": 0
+  },
+  "persisted_messages": 3639,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_sampled_peaks": {
+    "active": 0,
+    "queued": 0
+  },
+  "health_sampling_errors": [],
+  "batch_checkpoint": {
+    "batches": 1000,
+    "messages": 3799,
+    "max_batch": 8
+  },
+  "server_configuration_label": "base-repeat"
+}

@@ -1,0 +1,3 @@
+idle	2526679	503.922477
+wait/io/table/sql/handler	604405	2.4613124858
+wait/lock/table/sql/handler	394231	0.141390827228

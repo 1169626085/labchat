@@ -1,0 +1,26 @@
+✖ two C++ instances share sessions, idempotency, unread state and live delivery (1040.763513ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1110.776136
+
+✖ failing tests:
+
+test at web/tests/cluster.test.mjs:48:1
+✖ two C++ instances share sessions, idempotency, unread state and live delivery (1040.763513ms)
+  AssertionError [ERR_ASSERTION]: bounded C++ admission rejects overload
+      at TestContext.<anonymous> (file:///home/qing/7.labchat/web/tests/cluster.test.mjs:119:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

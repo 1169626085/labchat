@@ -1,0 +1,46 @@
+samples=17
+inclusive_sample_count	inclusive_percent	symbol
+17	100.00%	[unknown]
+17	100.00%	start_thread
+17	100.00%	clone3
+15	88.24%	labchat::coro::WorkerPool::worker_loop()
+7	41.18%	labchat::relay::client_loop(labchat::relay::client_loop(labchat::coro::UringExecutor&, std::shared_ptr<labchat::relay::Client>)::_ZN7labchat5relay11client_loopERNS_4coro13UringExecutorESt10shared_ptrINS0_6ClientEE.Frame*) [clone .actor]
+4	23.53%	operator new(unsigned long)
+3	17.65%	labchat::relay::IoShard::run_ordered()
+3	17.65%	__GI___libc_malloc
+2	11.76%	tcache_get
+2	11.76%	tcache_get_n
+2	11.76%	___pthread_cond_broadcast
+2	11.76%	labchat::relay::(anonymous namespace)::deliver_message(std::shared_ptr<labchat::relay::Client> const&, labchat::storage::MessageRecord const&, bool)
+2	11.76%	lll_mutex_unlock_optimized
+2	11.76%	__GI___pthread_mutex_unlock_usercnt
+2	11.76%	___pthread_mutex_unlock
+2	11.76%	labchat::relay::send_error(std::shared_ptr<labchat::relay::Client> const&, unsigned long, char const*, char const*)
+2	11.76%	labchat::relay::IoShard::dispatch_loop()
+1	5.88%	labchat::relay::(anonymous namespace)::parse_object(labchat::protocol::ChatFrame const&, std::unordered_map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, labchat::protocol::JsonValue, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, labchat::protocol::JsonValue> > >&, std::shared_ptr<labchat::relay::Client> const&) [clone .constprop.0]
+1	5.88%	labchat::protocol::parse_json_object(std::basic_string_view<char, std::char_traits<char> >, std::unordered_map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, labchat::protocol::JsonValue, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, labchat::protocol::JsonValue> > >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)
+1	5.88%	labchat::relay::IoShard::post(std::function<void ()>)
+1	5.88%	__GI___libc_write
+1	5.88%	free@plt
+1	5.88%	std::_Hashtable<labchat::coro::Operation*, labchat::coro::Operation*, std::allocator<labchat::coro::Operation*>, std::__detail::_Identity, std::equal_to<labchat::coro::Operation*>, std::hash<labchat::coro::Operation*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, true, true> >::_M_erase(std::integral_constant<bool, true>, labchat::coro::Operation* const&) [clone .isra.0]
+1	5.88%	labchat::coro::UringExecutor::maybe_release(labchat::coro::Operation*)
+1	5.88%	labchat::coro::Awaiter::await_resume()
+1	5.88%	__GI___clock_gettime
+1	5.88%	std::chrono::_V2::steady_clock::now()
+1	5.88%	__vdso_clock_gettime
+1	5.88%	std::condition_variable::notify_all()
+1	5.88%	labchat::protocol::FrameDecoder::feed(std::span<std::byte const, 18446744073709551615ul>)
+1	5.88%	labchat::relay::IoShard::post_ordered(std::function<void ()>)
+1	5.88%	std::function<void ()>& std::deque<std::function<void ()>, std::allocator<std::function<void ()> > >::emplace_back<std::function<void ()> >(std::function<void ()>&&) [clone .isra.0]
+1	5.88%	labchat::relay::enqueue_frame(std::shared_ptr<labchat::relay::Client> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool)
+1	5.88%	labchat::relay::writer_loop(labchat::relay::writer_loop(labchat::coro::UringExecutor&, std::shared_ptr<labchat::relay::Client>)::_ZN7labchat5relay11writer_loopERNS_4coro13UringExecutorESt10shared_ptrINS0_6ClientEE.Frame*) [clone .actor]
+1	5.88%	labchat::relay::(anonymous namespace)::message_body(labchat::storage::MessageRecord const&)
+1	5.88%	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > std::operator+<char, std::char_traits<char>, std::allocator<char> >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&)
+1	5.88%	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_mutate(unsigned long, unsigned long, char const*, unsigned long)
+1	5.88%	malloc@plt
+1	5.88%	labchat::relay::close_client(std::shared_ptr<labchat::relay::Client> const&, char const*)
+1	5.88%	labchat::protocol::json_quote[abi:cxx11](std::basic_string_view<char, std::char_traits<char> >)
+1	5.88%	labchat::relay::(anonymous namespace)::json_string_field(std::basic_string_view<char, std::char_traits<char> >, std::basic_string_view<char, std::char_traits<char> >)
+1	5.88%	checked_request2size
+1	5.88%	labchat::relay::(anonymous namespace)::make_frame(labchat::protocol::MessageType, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)
+1	5.88%	labchat::protocol::encode_frame[abi:cxx11](labchat::protocol::ChatFrame const&)

@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "base": "http://127.0.0.1:18787",
+  "concurrency": 8,
+  "elapsed_seconds": 10.044117405000001,
+  "completed_requests": 8478,
+  "successful_requests": 8478,
+  "failed_requests": 0,
+  "qps": 844.08,
+  "latency": {
+    "count": 8478,
+    "p50_ms": 6.83,
+    "p95_ms": 25.08,
+    "mean_ms": 9.46
+  },
+  "operations": {
+    "message.send": {
+      "count": 3079,
+      "p50_ms": 15.77,
+      "p95_ms": 27.99,
+      "mean_ms": 17.32
+    },
+    "message.history": {
+      "count": 1543,
+      "p50_ms": 4.32,
+      "p95_ms": 13.64,
+      "mean_ms": 5.36
+    },
+    "friend.list": {
+      "count": 772,
+      "p50_ms": 2.25,
+      "p95_ms": 6.9,
+      "mean_ms": 2.94
+    },
+    "user.search": {
+      "count": 773,
+      "p50_ms": 2,
+      "p95_ms": 7.21,
+      "mean_ms": 2.86
+    },
+    "group.list": {
+      "count": 773,
+      "p50_ms": 2.06,
+      "p95_ms": 10.47,
+      "mean_ms": 3.07
+    },
+    "message.inbox": {
+      "count": 773,
+      "p50_ms": 5.66,
+      "p95_ms": 12.85,
+      "mean_ms": 6.07
+    },
+    "message.ack": {
+      "count": 765,
+      "p50_ms": 8.61,
+      "p95_ms": 16.99,
+      "mean_ms": 9.24
+    }
+  },
+  "errors": {},
+  "cpu_cores": {
+    "server": 0.704,
+    "gateway": 0.251,
+    "mysql": 1.129
+  },
+  "account_prefix": "bmmwajqz4h"
+}

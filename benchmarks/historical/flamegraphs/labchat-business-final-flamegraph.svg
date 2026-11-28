@@ -1,0 +1,683 @@
+<?xml version="1.0" standalone="no"?>
+<svg version="1.1" width="1600" height="322" viewBox="0 0 1600 322" xmlns="http://www.w3.org/2000/svg">
+<title>LabChat CPU Flame Graph</title>
+<rect width="100%%" height="100%%" fill="#f8f8f8"/>
+<text x="12" y="24" font-size="18" font-family="Verdana">LabChat CPU Flame Graph</text>
+<g><title>clone3 (100.00%, 117 samples)</title>
+<rect x="0.000" y="276" width="1600.000" height="17" fill="hsl(249,74%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="289" font-size="11" font-family="Verdana" fill="#111">clone3</text>
+</g>
+<g><title>start_thread (100.00%, 117 samples)</title>
+<rect x="0.000" y="258" width="1600.000" height="17" fill="hsl(176,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="271" font-size="11" font-family="Verdana" fill="#111">start_thread</text>
+</g>
+<g><title>[unknown] (100.00%, 117 samples)</title>
+<rect x="0.000" y="240" width="1600.000" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="253" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>labchat::coro::WorkerPool::worker_loop() (96.58%, 113 samples)</title>
+<rect x="0.000" y="222" width="1545.299" height="17" fill="hsl(281,71%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="235" font-size="11" font-family="Verdana" fill="#111">labchat::coro::WorkerPool::worker_loop()</text>
+</g>
+<g><title>labchat::relay::client_loop(labchat::relay::client_loop(labchat::coro::UringExecutor&amp;, std::shared_ptr&lt;labchat::relay::Client&gt;)::_ZN7labchat5relay11client_loopERNS_4coro13UringExecutorESt10shared_ptrINS0_6ClientEE.Frame*) [clone .actor] (47.86%, 56 samples)</title>
+<rect x="0.000" y="204" width="765.812" height="17" fill="hsl(68,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="217" font-size="11" font-family="Verdana" fill="#111">labchat::relay::client_loop(labchat::relay::client_loop(labchat::coro::UringExecutor&amp;, std::shared_ptr&lt;labch...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::deliver_message(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::storage::MessageRecord const&amp;, bool) (15.38%, 18 samples)</title>
+<rect x="0.000" y="186" width="246.154" height="17" fill="hsl(273,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="199" font-size="11" font-family="Verdana" fill="#111">labchat::relay::(anonymous namespa...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::message_body(labchat::storage::MessageRecord const&amp;) (11.11%, 13 samples)</title>
+<rect x="0.000" y="168" width="177.778" height="17" fill="hsl(80,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="181" font-size="11" font-family="Verdana" fill="#111">labchat::relay::(anonymo...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::json_string_field(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (4.27%, 5 samples)</title>
+<rect x="0.000" y="150" width="68.376" height="17" fill="hsl(43,63%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="163" font-size="11" font-family="Verdana" fill="#111">labchat:...</text>
+</g>
+<g><title>labchat::protocol::json_quote[abi:cxx11](std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (1.71%, 2 samples)</title>
+<rect x="0.000" y="132" width="27.350" height="17" fill="hsl(102,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="145" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; std::operator+&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;) (1.71%, 2 samples)</title>
+<rect x="27.350" y="132" width="27.350" height="17" fill="hsl(31,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="30.350" y="145" font-size="11" font-family="Verdana" fill="#111">st...</text>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (0.85%, 1 samples)</title>
+<rect x="27.350" y="114" width="13.675" height="17" fill="hsl(258,58%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator new(unsigned long) (0.85%, 1 samples)</title>
+<rect x="27.350" y="96" width="13.675" height="17" fill="hsl(290,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>malloc@plt (0.85%, 1 samples)</title>
+<rect x="27.350" y="78" width="13.675" height="17" fill="hsl(349,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::append(char const*) (0.85%, 1 samples)</title>
+<rect x="54.701" y="132" width="13.675" height="17" fill="hsl(211,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::json_uint_field(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, unsigned long) (4.27%, 5 samples)</title>
+<rect x="68.376" y="150" width="68.376" height="17" fill="hsl(212,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="71.376" y="163" font-size="11" font-family="Verdana" fill="#111">labchat:...</text>
+</g>
+<g><title>labchat::protocol::json_quote[abi:cxx11](std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (3.42%, 4 samples)</title>
+<rect x="68.376" y="132" width="54.701" height="17" fill="hsl(102,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="71.376" y="145" font-size="11" font-family="Verdana" fill="#111">labcha...</text>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; std::operator+&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;) (0.85%, 1 samples)</title>
+<rect x="123.077" y="132" width="13.675" height="17" fill="hsl(31,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator delete(void*) (0.85%, 1 samples)</title>
+<rect x="136.752" y="150" width="13.675" height="17" fill="hsl(114,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::append(char const*) (0.85%, 1 samples)</title>
+<rect x="150.427" y="150" width="13.675" height="17" fill="hsl(211,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::enqueue_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool) (4.27%, 5 samples)</title>
+<rect x="177.778" y="168" width="68.376" height="17" fill="hsl(169,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="180.778" y="181" font-size="11" font-family="Verdana" fill="#111">labchat:...</text>
+</g>
+<g><title>operator new(unsigned long) (2.56%, 3 samples)</title>
+<rect x="177.778" y="150" width="41.026" height="17" fill="hsl(290,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="180.778" y="163" font-size="11" font-family="Verdana" fill="#111">oper...</text>
+</g>
+<g><title>__GI___libc_malloc (2.56%, 3 samples)</title>
+<rect x="177.778" y="132" width="41.026" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="180.778" y="145" font-size="11" font-family="Verdana" fill="#111">__GI...</text>
+</g>
+<g><title>_int_malloc (2.56%, 3 samples)</title>
+<rect x="177.778" y="114" width="41.026" height="17" fill="hsl(267,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="180.778" y="127" font-size="11" font-family="Verdana" fill="#111">_int...</text>
+</g>
+<g><title>std::__shared_count&lt;(__gnu_cxx::_Lock_policy)2&gt;::__shared_count(std::__shared_count&lt;(__gnu_cxx::_Lock_policy)2&gt; const&amp;) (0.85%, 1 samples)</title>
+<rect x="218.803" y="150" width="13.675" height="17" fill="hsl(271,56%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::handle_user_search(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;) (7.69%, 9 samples)</title>
+<rect x="246.154" y="186" width="123.077" height="17" fill="hsl(128,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="249.154" y="199" font-size="11" font-family="Verdana" fill="#111">labchat::relay::...</text>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::append(char const*, unsigned long) (3.42%, 4 samples)</title>
+<rect x="246.154" y="168" width="54.701" height="17" fill="hsl(230,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="249.154" y="181" font-size="11" font-family="Verdana" fill="#111">std::_...</text>
+</g>
+<g><title>__memcpy_avx_unaligned_erms (3.42%, 4 samples)</title>
+<rect x="246.154" y="150" width="54.701" height="17" fill="hsl(307,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="249.154" y="163" font-size="11" font-family="Verdana" fill="#111">__memc...</text>
+</g>
+<g><title>std::__future_base::_State_baseV2::wait() (1.71%, 2 samples)</title>
+<rect x="300.855" y="168" width="27.350" height="17" fill="hsl(216,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="303.855" y="181" font-size="11" font-family="Verdana" fill="#111">st...</text>
+</g>
+<g><title>std::__atomic_futex_unsigned_base::_M_futex_wait_until(unsigned int*, unsigned int, bool, std::chrono::duration&lt;long, std::ratio&lt;1l, 1l&gt; &gt;, std::chrono::duration&lt;long, std::ratio&lt;1l, 1000000000l&gt; &gt;) (1.71%, 2 samples)</title>
+<rect x="300.855" y="150" width="27.350" height="17" fill="hsl(161,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="303.855" y="163" font-size="11" font-family="Verdana" fill="#111">st...</text>
+</g>
+<g><title>syscall (1.71%, 2 samples)</title>
+<rect x="300.855" y="132" width="27.350" height="17" fill="hsl(332,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="303.855" y="145" font-size="11" font-family="Verdana" fill="#111">sy...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::send_system(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, unsigned long) (0.85%, 1 samples)</title>
+<rect x="328.205" y="168" width="13.675" height="17" fill="hsl(307,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::enqueue_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool) (0.85%, 1 samples)</title>
+<rect x="328.205" y="150" width="13.675" height="17" fill="hsl(169,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::IoShard::post_ordered(std::function&lt;void ()&gt;) (0.85%, 1 samples)</title>
+<rect x="328.205" y="132" width="13.675" height="17" fill="hsl(323,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_lock (0.85%, 1 samples)</title>
+<rect x="328.205" y="114" width="13.675" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator delete(void*, unsigned long) (0.85%, 1 samples)</title>
+<rect x="341.880" y="168" width="13.675" height="17" fill="hsl(65,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_base&lt;(__gnu_cxx::_Lock_policy)2&gt;::_M_release() (0.85%, 1 samples)</title>
+<rect x="355.556" y="168" width="13.675" height="17" fill="hsl(211,66%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_ptr_inplace&lt;std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_user_search(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_user_search(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#1}, std::allocator&lt;int&gt;, std::vector&lt;labchat::storage::UserRecord, std::allocator&lt;labchat::storage::UserRecord&gt; &gt; ()&gt;, std::allocator&lt;int&gt;, (__gnu_cxx::_Lock_policy)2&gt;::_M_dispose() (0.85%, 1 samples)</title>
+<rect x="355.556" y="150" width="13.675" height="17" fill="hsl(40,55%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_base&lt;(__gnu_cxx::_Lock_policy)2&gt;::_M_release() (0.85%, 1 samples)</title>
+<rect x="355.556" y="132" width="13.675" height="17" fill="hsl(211,66%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::handle_chat_impl(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;, bool) (6.84%, 8 samples)</title>
+<rect x="369.231" y="186" width="109.402" height="17" fill="hsl(350,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="372.231" y="199" font-size="11" font-family="Verdana" fill="#111">labchat::relay...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::parse_object(labchat::protocol::ChatFrame const&amp;, std::unordered_map&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, labchat::protocol::JsonValue, std::hash&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt;, std::equal_to&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt;, std::allocator&lt;std::pair&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const, labchat::protocol::JsonValue&gt; &gt; &gt;&amp;, std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;) [clone .constprop.0] (3.42%, 4 samples)</title>
+<rect x="369.231" y="168" width="54.701" height="17" fill="hsl(235,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="372.231" y="181" font-size="11" font-family="Verdana" fill="#111">labcha...</text>
+</g>
+<g><title>labchat::protocol::parse_json_object(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::unordered_map&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, labchat::protocol::JsonValue, std::hash&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt;, std::equal_to&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt;, std::allocator&lt;std::pair&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const, labchat::protocol::JsonValue&gt; &gt; &gt;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;) (3.42%, 4 samples)</title>
+<rect x="369.231" y="150" width="54.701" height="17" fill="hsl(317,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="372.231" y="163" font-size="11" font-family="Verdana" fill="#111">labcha...</text>
+</g>
+<g><title>__memset_avx2_unaligned_erms (0.85%, 1 samples)</title>
+<rect x="369.231" y="132" width="13.675" height="17" fill="hsl(171,71%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::protocol::(anonymous namespace)::parse_string(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, unsigned long&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;) [clone .constprop.0] (0.85%, 1 samples)</title>
+<rect x="382.906" y="132" width="13.675" height="17" fill="hsl(265,60%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::protocol::(anonymous namespace)::valid_utf8(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="382.906" y="114" width="13.675" height="17" fill="hsl(147,67%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const (0.85%, 1 samples)</title>
+<rect x="396.581" y="132" width="13.675" height="17" fill="hsl(259,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::IoShard::post_ordered(std::function&lt;void ()&gt;) (0.85%, 1 samples)</title>
+<rect x="423.932" y="168" width="13.675" height="17" fill="hsl(323,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::IoShard::update_queue_high_watermark() (0.85%, 1 samples)</title>
+<rect x="423.932" y="150" width="13.675" height="17" fill="hsl(202,72%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_unlock (0.85%, 1 samples)</title>
+<rect x="423.932" y="132" width="13.675" height="17" fill="hsl(120,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___pthread_mutex_unlock_usercnt (0.85%, 1 samples)</title>
+<rect x="423.932" y="114" width="13.675" height="17" fill="hsl(140,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_unlock_optimized (0.85%, 1 samples)</title>
+<rect x="423.932" y="96" width="13.675" height="17" fill="hsl(324,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::future&lt;bool&gt;::get() (0.85%, 1 samples)</title>
+<rect x="437.607" y="168" width="13.675" height="17" fill="hsl(175,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__future_base::_State_baseV2::wait() (0.85%, 1 samples)</title>
+<rect x="437.607" y="150" width="13.675" height="17" fill="hsl(216,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__atomic_futex_unsigned_base::_M_futex_wait_until(unsigned int*, unsigned int, bool, std::chrono::duration&lt;long, std::ratio&lt;1l, 1l&gt; &gt;, std::chrono::duration&lt;long, std::ratio&lt;1l, 1000000000l&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="437.607" y="132" width="13.675" height="17" fill="hsl(161,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>syscall (0.85%, 1 samples)</title>
+<rect x="437.607" y="114" width="13.675" height="17" fill="hsl(332,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>void std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::_M_construct&lt;char*&gt;(char*, char*, std::forward_iterator_tag) [clone .isra.0] (0.85%, 1 samples)</title>
+<rect x="451.282" y="168" width="13.675" height="17" fill="hsl(257,67%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator new(unsigned long) (0.85%, 1 samples)</title>
+<rect x="451.282" y="150" width="13.675" height="17" fill="hsl(290,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_malloc (0.85%, 1 samples)</title>
+<rect x="451.282" y="132" width="13.675" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>_int_malloc (0.85%, 1 samples)</title>
+<rect x="451.282" y="114" width="13.675" height="17" fill="hsl(267,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::coro::Awaiter::await_resume() (5.13%, 6 samples)</title>
+<rect x="478.632" y="186" width="82.051" height="17" fill="hsl(75,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="481.632" y="199" font-size="11" font-family="Verdana" fill="#111">labchat::c...</text>
+</g>
+<g><title>labchat::coro::UringExecutor::maybe_release(labchat::coro::Operation*) (2.56%, 3 samples)</title>
+<rect x="478.632" y="168" width="41.026" height="17" fill="hsl(74,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="481.632" y="181" font-size="11" font-family="Verdana" fill="#111">labc...</text>
+</g>
+<g><title>___pthread_cond_broadcast (1.71%, 2 samples)</title>
+<rect x="478.632" y="150" width="27.350" height="17" fill="hsl(63,68%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="481.632" y="163" font-size="11" font-family="Verdana" fill="#111">__...</text>
+</g>
+<g><title>std::_Hashtable&lt;labchat::coro::Operation*, labchat::coro::Operation*, std::allocator&lt;labchat::coro::Operation*&gt;, std::__detail::_Identity, std::equal_to&lt;labchat::coro::Operation*&gt;, std::hash&lt;labchat::coro::Operation*&gt;, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits&lt;false, true, true&gt; &gt;::_M_erase(std::integral_constant&lt;bool, true&gt;, labchat::coro::Operation* const&amp;) [clone .isra.0] (0.85%, 1 samples)</title>
+<rect x="505.983" y="150" width="13.675" height="17" fill="hsl(165,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator delete(void*, unsigned long) (0.85%, 1 samples)</title>
+<rect x="505.983" y="132" width="13.675" height="17" fill="hsl(65,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::coro::OperationPool::release(labchat::coro::Operation*) (1.71%, 2 samples)</title>
+<rect x="519.658" y="168" width="27.350" height="17" fill="hsl(47,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="522.658" y="181" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>___pthread_mutex_lock (0.85%, 1 samples)</title>
+<rect x="519.658" y="150" width="13.675" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_lock_optimized (0.85%, 1 samples)</title>
+<rect x="519.658" y="132" width="13.675" height="17" fill="hsl(75,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::protocol::FrameDecoder::feed(std::span&lt;std::byte const, 18446744073709551615ul&gt;) (2.56%, 3 samples)</title>
+<rect x="560.684" y="186" width="41.026" height="17" fill="hsl(57,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="563.684" y="199" font-size="11" font-family="Verdana" fill="#111">labc...</text>
+</g>
+<g><title>__memcpy_avx_unaligned_erms (0.85%, 1 samples)</title>
+<rect x="560.684" y="168" width="13.675" height="17" fill="hsl(307,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator new(unsigned long) (0.85%, 1 samples)</title>
+<rect x="574.359" y="168" width="13.675" height="17" fill="hsl(290,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_malloc (0.85%, 1 samples)</title>
+<rect x="574.359" y="150" width="13.675" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get (0.85%, 1 samples)</title>
+<rect x="574.359" y="132" width="13.675" height="17" fill="hsl(350,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get_n (0.85%, 1 samples)</title>
+<rect x="574.359" y="114" width="13.675" height="17" fill="hsl(35,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::handle_friend_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;) (2.56%, 3 samples)</title>
+<rect x="601.709" y="186" width="41.026" height="17" fill="hsl(267,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="604.709" y="199" font-size="11" font-family="Verdana" fill="#111">labc...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::send_system(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, unsigned long) (1.71%, 2 samples)</title>
+<rect x="601.709" y="168" width="27.350" height="17" fill="hsl(307,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="604.709" y="181" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::make_frame(labchat::protocol::MessageType, unsigned long, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;) (1.71%, 2 samples)</title>
+<rect x="601.709" y="150" width="27.350" height="17" fill="hsl(110,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="604.709" y="163" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::protocol::encode_frame[abi:cxx11](labchat::protocol::ChatFrame const&amp;) (0.85%, 1 samples)</title>
+<rect x="601.709" y="132" width="13.675" height="17" fill="hsl(161,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__future_base::_State_baseV2::wait() (0.85%, 1 samples)</title>
+<rect x="629.060" y="168" width="13.675" height="17" fill="hsl(216,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__atomic_futex_unsigned_base::_M_futex_wait_until(unsigned int*, unsigned int, bool, std::chrono::duration&lt;long, std::ratio&lt;1l, 1l&gt; &gt;, std::chrono::duration&lt;long, std::ratio&lt;1l, 1000000000l&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="629.060" y="150" width="13.675" height="17" fill="hsl(161,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>syscall (0.85%, 1 samples)</title>
+<rect x="629.060" y="132" width="13.675" height="17" fill="hsl(332,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::send_friend_request_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, unsigned long) (2.56%, 3 samples)</title>
+<rect x="642.735" y="186" width="41.026" height="17" fill="hsl(316,71%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="645.735" y="199" font-size="11" font-family="Verdana" fill="#111">labc...</text>
+</g>
+<g><title>operator new(unsigned long) (1.71%, 2 samples)</title>
+<rect x="642.735" y="168" width="27.350" height="17" fill="hsl(290,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="645.735" y="181" font-size="11" font-family="Verdana" fill="#111">op...</text>
+</g>
+<g><title>__GI___libc_malloc (1.71%, 2 samples)</title>
+<rect x="642.735" y="150" width="27.350" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="645.735" y="163" font-size="11" font-family="Verdana" fill="#111">__...</text>
+</g>
+<g><title>_int_malloc (0.85%, 1 samples)</title>
+<rect x="642.735" y="132" width="13.675" height="17" fill="hsl(267,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get (0.85%, 1 samples)</title>
+<rect x="656.410" y="132" width="13.675" height="17" fill="hsl(350,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get_n (0.85%, 1 samples)</title>
+<rect x="656.410" y="114" width="13.675" height="17" fill="hsl(35,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::send_system(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, unsigned long) (0.85%, 1 samples)</title>
+<rect x="670.085" y="168" width="13.675" height="17" fill="hsl(307,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::make_system_body(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="670.085" y="150" width="13.675" height="17" fill="hsl(181,56%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::json_string_field(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="670.085" y="132" width="13.675" height="17" fill="hsl(43,63%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::protocol::json_quote[abi:cxx11](std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="670.085" y="114" width="13.675" height="17" fill="hsl(102,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator new(unsigned long) (0.85%, 1 samples)</title>
+<rect x="670.085" y="96" width="13.675" height="17" fill="hsl(290,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_malloc (0.85%, 1 samples)</title>
+<rect x="670.085" y="78" width="13.675" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get (0.85%, 1 samples)</title>
+<rect x="670.085" y="60" width="13.675" height="17" fill="hsl(350,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get_n (0.85%, 1 samples)</title>
+<rect x="670.085" y="42" width="13.675" height="17" fill="hsl(35,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::coro::UringExecutor::async_recv(int, void*, unsigned long, int) (1.71%, 2 samples)</title>
+<rect x="683.761" y="186" width="27.350" height="17" fill="hsl(46,66%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="686.761" y="199" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::coro::OperationPool::acquire() (1.71%, 2 samples)</title>
+<rect x="683.761" y="168" width="27.350" height="17" fill="hsl(138,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="686.761" y="181" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>___pthread_mutex_lock (1.71%, 2 samples)</title>
+<rect x="683.761" y="150" width="27.350" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="686.761" y="163" font-size="11" font-family="Verdana" fill="#111">__...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::handle_room_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;) (1.71%, 2 samples)</title>
+<rect x="711.111" y="186" width="27.350" height="17" fill="hsl(272,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="714.111" y="199" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>___pthread_mutex_unlock (0.85%, 1 samples)</title>
+<rect x="711.111" y="168" width="13.675" height="17" fill="hsl(120,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___pthread_mutex_unlock_usercnt (0.85%, 1 samples)</title>
+<rect x="711.111" y="150" width="13.675" height="17" fill="hsl(140,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_unlock_optimized (0.85%, 1 samples)</title>
+<rect x="711.111" y="132" width="13.675" height="17" fill="hsl(324,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___lll_lock_wake (0.85%, 1 samples)</title>
+<rect x="711.111" y="114" width="13.675" height="17" fill="hsl(118,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::mutex::lock() (0.85%, 1 samples)</title>
+<rect x="724.786" y="168" width="13.675" height="17" fill="hsl(206,61%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_lock (0.85%, 1 samples)</title>
+<rect x="724.786" y="150" width="13.675" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::send_room_invite_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, unsigned long) (0.85%, 1 samples)</title>
+<rect x="738.462" y="186" width="13.675" height="17" fill="hsl(143,68%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_base&lt;(__gnu_cxx::_Lock_policy)2&gt;::_M_release() (0.85%, 1 samples)</title>
+<rect x="738.462" y="168" width="13.675" height="17" fill="hsl(211,66%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_ptr_inplace&lt;std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::send_room_invite_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, unsigned long)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::send_room_invite_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, unsigned long)::{lambda()#1}&amp;&amp;)::{lambda()#1}, std::allocator&lt;int&gt;, std::vector&lt;labchat::storage::RoomInviteRecord, std::allocator&lt;labchat::storage::RoomInviteRecord&gt; &gt; ()&gt;, std::allocator&lt;int&gt;, (__gnu_cxx::_Lock_policy)2&gt;::_M_dispose() (0.85%, 1 samples)</title>
+<rect x="738.462" y="150" width="13.675" height="17" fill="hsl(171,71%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__future_base::_Result&lt;std::vector&lt;labchat::storage::RoomInviteRecord, std::allocator&lt;labchat::storage::RoomInviteRecord&gt; &gt; &gt;::_M_destroy() (0.85%, 1 samples)</title>
+<rect x="738.462" y="132" width="13.675" height="17" fill="hsl(167,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__future_base::_Result_base::~_Result_base() (0.85%, 1 samples)</title>
+<rect x="738.462" y="114" width="13.675" height="17" fill="hsl(305,60%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::IoShard::run_ordered() (18.80%, 22 samples)</title>
+<rect x="765.812" y="204" width="300.855" height="17" fill="hsl(199,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="768.812" y="217" font-size="11" font-family="Verdana" fill="#111">labchat::relay::IoShard::run_ordered()</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::handle_chat_impl(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;, bool) (6.84%, 8 samples)</title>
+<rect x="765.812" y="186" width="109.402" height="17" fill="hsl(350,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="768.812" y="199" font-size="11" font-family="Verdana" fill="#111">labchat::relay...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::deliver_message(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::storage::MessageRecord const&amp;, bool) (6.84%, 8 samples)</title>
+<rect x="765.812" y="168" width="109.402" height="17" fill="hsl(273,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="768.812" y="181" font-size="11" font-family="Verdana" fill="#111">labchat::relay...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::message_body(labchat::storage::MessageRecord const&amp;) (4.27%, 5 samples)</title>
+<rect x="765.812" y="150" width="68.376" height="17" fill="hsl(80,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="768.812" y="163" font-size="11" font-family="Verdana" fill="#111">labchat:...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::json_string_field(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (1.71%, 2 samples)</title>
+<rect x="765.812" y="132" width="27.350" height="17" fill="hsl(43,63%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="768.812" y="145" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::protocol::json_quote[abi:cxx11](std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="765.812" y="114" width="13.675" height="17" fill="hsl(102,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; std::operator+&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;) (0.85%, 1 samples)</title>
+<rect x="779.487" y="114" width="13.675" height="17" fill="hsl(31,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::_M_mutate(unsigned long, unsigned long, char const*, unsigned long) (0.85%, 1 samples)</title>
+<rect x="779.487" y="96" width="13.675" height="17" fill="hsl(258,58%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::json_uint_field(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, unsigned long) (1.71%, 2 samples)</title>
+<rect x="793.162" y="132" width="27.350" height="17" fill="hsl(212,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="796.162" y="145" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::protocol::json_quote[abi:cxx11](std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (0.85%, 1 samples)</title>
+<rect x="793.162" y="114" width="13.675" height="17" fill="hsl(102,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; std::operator+&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;) (0.85%, 1 samples)</title>
+<rect x="806.838" y="114" width="13.675" height="17" fill="hsl(31,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__memcpy_avx_unaligned_erms (0.85%, 1 samples)</title>
+<rect x="806.838" y="96" width="13.675" height="17" fill="hsl(307,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; std::operator+&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;) (0.85%, 1 samples)</title>
+<rect x="820.513" y="132" width="13.675" height="17" fill="hsl(31,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::enqueue_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool) (2.56%, 3 samples)</title>
+<rect x="834.188" y="150" width="41.026" height="17" fill="hsl(169,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="837.188" y="163" font-size="11" font-family="Verdana" fill="#111">labc...</text>
+</g>
+<g><title>labchat::relay::IoShard::post_ordered(std::function&lt;void ()&gt;) (0.85%, 1 samples)</title>
+<rect x="834.188" y="132" width="13.675" height="17" fill="hsl(323,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Function_handler&lt;void (), labchat::relay::enqueue_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool)::{lambda()#1}&gt;::_M_invoke(std::_Any_data const&amp;) (6.84%, 8 samples)</title>
+<rect x="875.214" y="186" width="109.402" height="17" fill="hsl(215,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="878.214" y="199" font-size="11" font-family="Verdana" fill="#111">std::_Function...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::enqueue_frame_local(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool) (5.13%, 6 samples)</title>
+<rect x="875.214" y="168" width="82.051" height="17" fill="hsl(153,73%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="878.214" y="181" font-size="11" font-family="Verdana" fill="#111">labchat::r...</text>
+</g>
+<g><title>labchat::coro::UringExecutor::spawn(labchat::coro::Task&lt;void&gt;) (1.71%, 2 samples)</title>
+<rect x="875.214" y="150" width="27.350" height="17" fill="hsl(224,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="878.214" y="163" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::coro::WorkerPool::post(std::function&lt;void ()&gt;) (1.71%, 2 samples)</title>
+<rect x="875.214" y="132" width="27.350" height="17" fill="hsl(345,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="878.214" y="145" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>___pthread_mutex_lock (0.85%, 1 samples)</title>
+<rect x="875.214" y="114" width="13.675" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_lock_optimized (0.85%, 1 samples)</title>
+<rect x="875.214" y="96" width="13.675" height="17" fill="hsl(75,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_unlock (0.85%, 1 samples)</title>
+<rect x="888.889" y="114" width="13.675" height="17" fill="hsl(120,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___pthread_mutex_unlock_usercnt (0.85%, 1 samples)</title>
+<rect x="888.889" y="96" width="13.675" height="17" fill="hsl(140,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_unlock_optimized (0.85%, 1 samples)</title>
+<rect x="888.889" y="78" width="13.675" height="17" fill="hsl(324,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp; std::deque&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;::emplace_back&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt;(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;) [clone .isra.0] (1.71%, 2 samples)</title>
+<rect x="902.564" y="150" width="27.350" height="17" fill="hsl(110,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="905.564" y="163" font-size="11" font-family="Verdana" fill="#111">st...</text>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::basic_string(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;&amp;&amp;) (1.71%, 2 samples)</title>
+<rect x="902.564" y="132" width="27.350" height="17" fill="hsl(176,56%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="905.564" y="145" font-size="11" font-family="Verdana" fill="#111">st...</text>
+</g>
+<g><title>std::chrono::_V2::steady_clock::now() (0.85%, 1 samples)</title>
+<rect x="929.915" y="150" width="13.675" height="17" fill="hsl(201,56%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___clock_gettime (0.85%, 1 samples)</title>
+<rect x="929.915" y="132" width="13.675" height="17" fill="hsl(333,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__vdso_clock_gettime (0.85%, 1 samples)</title>
+<rect x="929.915" y="114" width="13.675" height="17" fill="hsl(108,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::IoShard::post(std::function&lt;void ()&gt;) (2.56%, 3 samples)</title>
+<rect x="984.615" y="186" width="41.026" height="17" fill="hsl(343,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="987.615" y="199" font-size="11" font-family="Verdana" fill="#111">labc...</text>
+</g>
+<g><title>__GI___libc_write (0.85%, 1 samples)</title>
+<rect x="984.615" y="168" width="13.675" height="17" fill="hsl(89,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_write (0.85%, 1 samples)</title>
+<rect x="984.615" y="150" width="13.675" height="17" fill="hsl(89,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_unlock (0.85%, 1 samples)</title>
+<rect x="998.291" y="168" width="13.675" height="17" fill="hsl(120,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___pthread_mutex_unlock_usercnt (0.85%, 1 samples)</title>
+<rect x="998.291" y="150" width="13.675" height="17" fill="hsl(140,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_unlock_optimized (0.85%, 1 samples)</title>
+<rect x="998.291" y="132" width="13.675" height="17" fill="hsl(324,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::function&lt;void ()&gt;&amp; std::deque&lt;std::function&lt;void ()&gt;, std::allocator&lt;std::function&lt;void ()&gt; &gt; &gt;::emplace_back&lt;std::function&lt;void ()&gt; &gt;(std::function&lt;void ()&gt;&amp;&amp;) [clone .isra.0] (0.85%, 1 samples)</title>
+<rect x="1011.966" y="168" width="13.675" height="17" fill="hsl(92,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Function_handler&lt;void (), labchat::relay::enqueue_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool)::{lambda()#1}&gt;::_M_manager(std::_Any_data&amp;, std::_Any_data const&amp;, std::_Manager_operation) (2.56%, 3 samples)</title>
+<rect x="1025.641" y="186" width="41.026" height="17" fill="hsl(358,58%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1028.641" y="199" font-size="11" font-family="Verdana" fill="#111">std:...</text>
+</g>
+<g><title>__GI___libc_free (1.71%, 2 samples)</title>
+<rect x="1025.641" y="168" width="27.350" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1028.641" y="181" font-size="11" font-family="Verdana" fill="#111">__...</text>
+</g>
+<g><title>operator delete(void*, unsigned long) (0.85%, 1 samples)</title>
+<rect x="1052.991" y="168" width="13.675" height="17" fill="hsl(65,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::relay::writer_loop(labchat::relay::writer_loop(labchat::coro::UringExecutor&amp;, std::shared_ptr&lt;labchat::relay::Client&gt;)::_ZN7labchat5relay11writer_loopERNS_4coro13UringExecutorESt10shared_ptrINS0_6ClientEE.Frame*) [clone .actor] (16.24%, 19 samples)</title>
+<rect x="1066.667" y="204" width="259.829" height="17" fill="hsl(48,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1069.667" y="217" font-size="11" font-family="Verdana" fill="#111">labchat::relay::writer_loop(labchat:...</text>
+</g>
+<g><title>labchat::coro::Awaiter::await_suspend(std::__n4861::coroutine_handle&lt;void&gt;) (5.98%, 7 samples)</title>
+<rect x="1066.667" y="186" width="95.726" height="17" fill="hsl(294,69%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1069.667" y="199" font-size="11" font-family="Verdana" fill="#111">labchat::cor...</text>
+</g>
+<g><title>labchat::coro::UringExecutor::submit(labchat::coro::Operation*) (5.98%, 7 samples)</title>
+<rect x="1066.667" y="168" width="95.726" height="17" fill="hsl(335,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1069.667" y="181" font-size="11" font-family="Verdana" fill="#111">labchat::cor...</text>
+</g>
+<g><title>___pthread_mutex_lock (1.71%, 2 samples)</title>
+<rect x="1066.667" y="150" width="27.350" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1069.667" y="163" font-size="11" font-family="Verdana" fill="#111">__...</text>
+</g>
+<g><title>lll_mutex_lock_optimized (1.71%, 2 samples)</title>
+<rect x="1066.667" y="132" width="27.350" height="17" fill="hsl(75,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1069.667" y="145" font-size="11" font-family="Verdana" fill="#111">ll...</text>
+</g>
+<g><title>[unknown] (0.85%, 1 samples)</title>
+<rect x="1094.017" y="150" width="13.675" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_unlock (0.85%, 1 samples)</title>
+<rect x="1107.692" y="150" width="13.675" height="17" fill="hsl(120,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator new(unsigned long) (0.85%, 1 samples)</title>
+<rect x="1121.368" y="150" width="13.675" height="17" fill="hsl(290,70%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_malloc (0.85%, 1 samples)</title>
+<rect x="1121.368" y="132" width="13.675" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>_int_malloc (0.85%, 1 samples)</title>
+<rect x="1121.368" y="114" width="13.675" height="17" fill="hsl(267,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::coro::Awaiter::await_resume() (5.13%, 6 samples)</title>
+<rect x="1162.393" y="186" width="82.051" height="17" fill="hsl(75,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1165.393" y="199" font-size="11" font-family="Verdana" fill="#111">labchat::c...</text>
+</g>
+<g><title>___pthread_mutex_lock (2.56%, 3 samples)</title>
+<rect x="1162.393" y="168" width="41.026" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1165.393" y="181" font-size="11" font-family="Verdana" fill="#111">___p...</text>
+</g>
+<g><title>lll_mutex_lock_optimized (0.85%, 1 samples)</title>
+<rect x="1162.393" y="150" width="13.675" height="17" fill="hsl(75,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::coro::UringExecutor::maybe_release(labchat::coro::Operation*) (1.71%, 2 samples)</title>
+<rect x="1203.419" y="168" width="27.350" height="17" fill="hsl(74,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1206.419" y="181" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>std::_Hashtable&lt;labchat::coro::Operation*, labchat::coro::Operation*, std::allocator&lt;labchat::coro::Operation*&gt;, std::__detail::_Identity, std::equal_to&lt;labchat::coro::Operation*&gt;, std::hash&lt;labchat::coro::Operation*&gt;, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits&lt;false, true, true&gt; &gt;::_M_erase(std::integral_constant&lt;bool, true&gt;, labchat::coro::Operation* const&amp;) [clone .isra.0] (1.71%, 2 samples)</title>
+<rect x="1203.419" y="150" width="27.350" height="17" fill="hsl(165,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1206.419" y="163" font-size="11" font-family="Verdana" fill="#111">st...</text>
+</g>
+<g><title>operator delete(void*) (0.85%, 1 samples)</title>
+<rect x="1203.419" y="132" width="13.675" height="17" fill="hsl(114,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>operator delete(void*, unsigned long)@plt (0.85%, 1 samples)</title>
+<rect x="1217.094" y="132" width="13.675" height="17" fill="hsl(196,71%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_unlock (0.85%, 1 samples)</title>
+<rect x="1230.769" y="168" width="13.675" height="17" fill="hsl(120,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___pthread_mutex_unlock_usercnt (0.85%, 1 samples)</title>
+<rect x="1230.769" y="150" width="13.675" height="17" fill="hsl(140,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_unlock_optimized (0.85%, 1 samples)</title>
+<rect x="1230.769" y="132" width="13.675" height="17" fill="hsl(324,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_free (0.85%, 1 samples)</title>
+<rect x="1244.444" y="186" width="13.675" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>_int_free (0.85%, 1 samples)</title>
+<rect x="1244.444" y="168" width="13.675" height="17" fill="hsl(36,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::_M_assign(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) (0.85%, 1 samples)</title>
+<rect x="1258.120" y="186" width="13.675" height="17" fill="hsl(142,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::_M_dispose() (0.85%, 1 samples)</title>
+<rect x="1258.120" y="168" width="13.675" height="17" fill="hsl(74,69%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::deque&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, std::allocator&lt;std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; &gt; &gt;::pop_front() (0.85%, 1 samples)</title>
+<rect x="1271.795" y="186" width="13.675" height="17" fill="hsl(291,66%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_free (0.85%, 1 samples)</title>
+<rect x="1271.795" y="168" width="13.675" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>_int_free (0.85%, 1 samples)</title>
+<rect x="1271.795" y="150" width="13.675" height="17" fill="hsl(36,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::mutex::lock() (0.85%, 1 samples)</title>
+<rect x="1285.470" y="186" width="13.675" height="17" fill="hsl(206,61%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_lock (0.85%, 1 samples)</title>
+<rect x="1285.470" y="168" width="13.675" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_cond_wait (3.42%, 4 samples)</title>
+<rect x="1326.496" y="204" width="54.701" height="17" fill="hsl(271,56%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1329.496" y="217" font-size="11" font-family="Verdana" fill="#111">___pth...</text>
+</g>
+<g><title>__pthread_cond_wait_common (3.42%, 4 samples)</title>
+<rect x="1326.496" y="186" width="54.701" height="17" fill="hsl(299,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1329.496" y="199" font-size="11" font-family="Verdana" fill="#111">__pthr...</text>
+</g>
+<g><title>__GI___futex_abstimed_wait_cancelable64 (3.42%, 4 samples)</title>
+<rect x="1326.496" y="168" width="54.701" height="17" fill="hsl(225,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1329.496" y="181" font-size="11" font-family="Verdana" fill="#111">__GI__...</text>
+</g>
+<g><title>__futex_abstimed_wait_common (3.42%, 4 samples)</title>
+<rect x="1326.496" y="150" width="54.701" height="17" fill="hsl(309,59%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1329.496" y="163" font-size="11" font-family="Verdana" fill="#111">__fute...</text>
+</g>
+<g><title>__futex_abstimed_wait_common64 (3.42%, 4 samples)</title>
+<rect x="1326.496" y="132" width="54.701" height="17" fill="hsl(85,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1329.496" y="145" font-size="11" font-family="Verdana" fill="#111">__fute...</text>
+</g>
+<g><title>__GI___pthread_disable_asynccancel (0.85%, 1 samples)</title>
+<rect x="1326.496" y="114" width="13.675" height="17" fill="hsl(140,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>___pthread_mutex_lock (2.56%, 3 samples)</title>
+<rect x="1381.197" y="204" width="41.026" height="17" fill="hsl(99,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1384.197" y="217" font-size="11" font-family="Verdana" fill="#111">___p...</text>
+</g>
+<g><title>___pthread_mutex_unlock (2.56%, 3 samples)</title>
+<rect x="1422.222" y="204" width="41.026" height="17" fill="hsl(120,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1425.222" y="217" font-size="11" font-family="Verdana" fill="#111">___p...</text>
+</g>
+<g><title>__GI___pthread_mutex_unlock_usercnt (0.85%, 1 samples)</title>
+<rect x="1422.222" y="186" width="13.675" height="17" fill="hsl(140,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>lll_mutex_unlock_optimized (0.85%, 1 samples)</title>
+<rect x="1422.222" y="168" width="13.675" height="17" fill="hsl(324,74%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___lll_lock_wake (0.85%, 1 samples)</title>
+<rect x="1422.222" y="150" width="13.675" height="17" fill="hsl(118,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Function_handler&lt;void (), labchat::relay::IoShard::run_ordered()::{lambda()#1}&gt;::_M_manager(std::_Any_data&amp;, std::_Any_data const&amp;, std::_Manager_operation) (1.71%, 2 samples)</title>
+<rect x="1463.248" y="204" width="27.350" height="17" fill="hsl(346,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1466.248" y="217" font-size="11" font-family="Verdana" fill="#111">st...</text>
+</g>
+<g><title>labchat::coro::UringExecutor::completion_loop() (2.56%, 3 samples)</title>
+<rect x="1545.299" y="222" width="41.026" height="17" fill="hsl(102,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1548.299" y="235" font-size="11" font-family="Verdana" fill="#111">labc...</text>
+</g>
+<g><title>labchat::coro::UringExecutor::on_cqe(labchat::coro::CompletionTag*, int) (1.71%, 2 samples)</title>
+<rect x="1545.299" y="204" width="27.350" height="17" fill="hsl(295,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1548.299" y="217" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::coro::UringExecutor::post_resume(labchat::coro::Operation*) (1.71%, 2 samples)</title>
+<rect x="1545.299" y="186" width="27.350" height="17" fill="hsl(33,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1548.299" y="199" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>labchat::coro::WorkerPool::post(std::function&lt;void ()&gt;) (1.71%, 2 samples)</title>
+<rect x="1545.299" y="168" width="27.350" height="17" fill="hsl(345,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1548.299" y="181" font-size="11" font-family="Verdana" fill="#111">la...</text>
+</g>
+<g><title>io_uring_wait_cqes (0.85%, 1 samples)</title>
+<rect x="1572.650" y="204" width="13.675" height="17" fill="hsl(99,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.85%, 1 samples)</title>
+<rect x="1572.650" y="186" width="13.675" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::storage::DatabaseThreadPool::worker_loop() (0.85%, 1 samples)</title>
+<rect x="1586.325" y="222" width="13.675" height="17" fill="hsl(196,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_friend_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_friend_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#2}, std::allocator&lt;int&gt;, void ()&gt;::_M_run() (0.85%, 1 samples)</title>
+<rect x="1586.325" y="204" width="13.675" height="17" fill="hsl(110,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__future_base::_State_baseV2::_M_set_result(std::function&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; ()&gt;, bool) [clone .constprop.0] (0.85%, 1 samples)</title>
+<rect x="1586.325" y="186" width="13.675" height="17" fill="hsl(152,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__pthread_once_slow (0.85%, 1 samples)</title>
+<rect x="1586.325" y="168" width="13.675" height="17" fill="hsl(149,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__future_base::_State_baseV2::_M_do_set(std::function&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; ()&gt;*, bool*) (0.85%, 1 samples)</title>
+<rect x="1586.325" y="150" width="13.675" height="17" fill="hsl(150,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Function_handler&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; (), std::__future_base::_Task_setter&lt;std::unique_ptr&lt;std::__future_base::_Result&lt;void&gt;, std::__future_base::_Result_base::_Deleter&gt;, std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_friend_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_friend_list(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#2}, std::allocator&lt;int&gt;, void ()&gt;::_M_run()::{lambda()#1}, void&gt; &gt;::_M_invoke(std::_Any_data const&amp;) (0.85%, 1 samples)</title>
+<rect x="1586.325" y="132" width="13.675" height="17" fill="hsl(155,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+</svg>

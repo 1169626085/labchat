@@ -1,0 +1,2 @@
+684	0.171751191	0.058311	684	684	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+684	0.106334925	0.031316	684	684	SELECT ID , `password_hash` , `paused` FROM `lc_accounts` WHERE `username` = ? LIMIT ?

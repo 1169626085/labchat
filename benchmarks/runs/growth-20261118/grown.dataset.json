@@ -1,0 +1,6 @@
+{
+  "lc_accounts": 16,
+  "lc_messages": 34579,
+  "lc_deliveries": 92329,
+  "unread_count_explain_tsv": "1\tSIMPLE\tm\trange\tPRIMARY,history\thistory\t330\tNULL\t2479\tUsing where; Using index\n1\tSIMPLE\td\teq_ref\tPRIMARY,inbox\tPRIMARY\t16\tplatform_capacity_test.m.id,const\t1\tUsing where"
+}

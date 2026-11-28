@@ -1,0 +1,13 @@
+39824	2.680463373	0.717462	39835	39835	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+277	0.961255553	0	0	0	COMMIT 
+2215	0.187591376	0.037953	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) /* , ... */ 
+2215	0.161076942	0.044107	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) 
+2215	0.14208372	0.035935	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+2215	0.134316667	0.018119	35440	35440	SELECT `user_id` FROM `lc_members` WHERE `group_id` = ? 
+2215	0.133049864	0.033239	2215	2215	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ID = ? 
+2215	0.104226492	0.026155	2215	2215	SELECT ID FROM `lc_accounts` WHERE ID = ? FOR UPDATE 
+2215	0.102001169	0.023144	2215	2215	SELECT ROLE FROM `lc_members` WHERE `group_id` = ? AND `user_id` = ? 
+2215	0.098403538	0.024734	2215	2215	SELECT ID FROM `lc_groups` WHERE ID = ? FOR UPDATE 
+2215	0.048431702	0	0	0	SAVEPOINT `message_item` 
+277	0.01544781	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+277	0.005452489	0	0	0	START TRANSACTION

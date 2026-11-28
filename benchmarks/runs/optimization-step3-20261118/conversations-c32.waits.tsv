@@ -1,0 +1,5 @@
+idle	399159	57.070396
+wait/io/file/aria/MAI	516916	2.39706122516
+wait/io/table/sql/handler	435563	1.289845982292
+wait/io/file/aria/MAD	117545	0.97876676996
+wait/lock/table/sql/handler	164592	0.060204411932

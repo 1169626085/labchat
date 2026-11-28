@@ -1,0 +1,9 @@
+2097	6.634540204	0	0	0	COMMIT 
+21595	1.557055257	0.426241	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+2097	0.419303087	0.126681	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) /* , ... */ 
+2097	0.333223558	0.06292	21596	21596	SELECT ID , `sender_id` , `client_id` , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ( `sender_id` , `client_id` ) IN ( (...) /* , ... */ ) 
+5399	0.3308982	0.077524	5399	5399	SELECT ? FROM `lc_friends` WHERE `low_id` = ? AND `high_id` = ? 
+2097	0.324954093	0.091366	10798	10798	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (...) ORDER BY ID FOR UPDATE 
+2097	0.273452078	0.069188	0	0	INSERT INTO `lc_conversation_state` ( `user_id` , `conversation` , `last_message_id` , `unread` ) VALUES (...) /* , ... */ ON DUPLICATE KEY UPDATE `last_message_id` = `GREATEST` ( `last_message_id` , VALUES ( `last_message_id` ) ) , `unread` = `unread` + VALUES ( `unread` ) 
+2097	0.2157144	0.052474	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) /* , ... */ 
+2097	0.068699348	0	0	0	START TRANSACTION

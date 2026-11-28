@@ -1,0 +1,37 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-tfbkpt9e/platform-default.json",
+  "transport": "http",
+  "scenario": "connections",
+  "connections": 1000,
+  "unique_accounts": true,
+  "process_ids": {
+    "mysql": 85473,
+    "redis": 85490,
+    "server": 85495,
+    "gateway": 85524
+  },
+  "opened": 1000,
+  "total_websockets": 1016,
+  "distinct_identities": 1000,
+  "registration_login_seconds": 46.73766182799999,
+  "resources": {
+    "mysql": {
+      "rss_mib": 222.4296875,
+      "threads": 21
+    },
+    "redis": {
+      "rss_mib": 13.58203125,
+      "threads": 5
+    },
+    "server": {
+      "rss_mib": 34.5234375,
+      "threads": 38
+    },
+    "gateway": {
+      "rss_mib": 144.7265625,
+      "threads": 11
+    }
+  },
+  "seconds": 2.7335015360000035,
+  "client_rss_delta_mib": 14.20703125
+}

@@ -1,0 +1,35 @@
+3948	14.113711898	0	0	0	COMMIT 
+2579	9.778342353	0.068811	2580	2580	SELECT ID FROM `lc_groups` WHERE ID IN (?) ORDER BY ID FOR UPDATE 
+23764	6.256576144	0.843026	23770	23770	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+1196	5.399931891	0.048617	4969	4969	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (...) ORDER BY ID FOR UPDATE 
+32086	3.073451327	0.710165	32093	32092	SELECT `joined_after` FROM `lc_members` WHERE `group_id` = ? AND `user_id` = ? 
+10093	1.153117704	0.311789	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+2539	1.055752426	0.096168	49023	49023	SELECT `message_id` , `read_at` IS NOT NULL FROM `lc_deliveries` FORCE INDEX ( PRIMARY ) WHERE `user_id` = ? AND `message_id` IN (...) ORDER BY `message_id` FOR UPDATE 
+6281	0.877332487	0.229024	17990	17988	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (...) 
+1408	0.843752027	0.066321	0	0	INSERT INTO `lc_conversation_state` ( `user_id` , `conversation` , `last_message_id` , `unread` ) VALUES (...) /* , ... */ ON DUPLICATE KEY UPDATE `last_message_id` = `GREATEST` ( `last_message_id` , VALUES ( `last_message_id` ) ) , `unread` = `unread` + VALUES ( `unread` ) 
+4537	0.837003306	0.148264	47114	47114	SELECT `message_id` , MAX ( `delivered_at` IS NOT NULL ) , MAX ( `read_at` IS NOT NULL ) FROM `lc_deliveries` WHERE `message_id` IN (...) GROUP BY `message_id` 
+5082	0.795371523	0.18159	55919	5083	SELECT `g` . `id` , `g` . `name` , `g` . `owner_id` , `g` . `is_public` , `g` . `join_approval` , `g` . `invite_approval` , ( SELECT COUNT ( * ) FROM `lc_members` `m` WHERE `m` . `group_id` = `g` . `id` ) FROM `lc_groups` `g` WHERE `g` . `id` = ? 
+2539	0.782408293	0.111784	98006	49003	SELECT `m` . `id` , `m` . `conversation` , `m` . `sender_id` , `m` . `body` , `DATE_FORMAT` ( `m` . `created_at` , ? ) FROM `lc_deliveries` `d` JOIN `lc_messages` `m` ON `m` . `id` = `d` . `message_id` WHERE `d` . `user_id` = ? AND `d` . `delivered_at` IS NULL AND `m` . `id` > ? ORDER BY `m` . `id` LIMIT ? 
+2033	0.780705642	0.067404	2033	0	UPDATE `lc_conversation_state` SET `unread` = `unread` - `LEAST` ( `unread` , ? ) WHERE `user_id` = ? AND `conversation` = ? 
+2540	0.702016948	0.110508	49023	0	UPDATE `lc_deliveries` FORCE INDEX ( PRIMARY ) SET `delivered_at` = COALESCE ( `delivered_at` , NOW (?) ) , `read_at` = COALESCE ( `read_at` , NOW (?) ) WHERE `user_id` = ? AND `message_id` IN (...) 
+5492	0.521984497	0.124563	4503	4503	SELECT ? FROM `lc_friends` WHERE `low_id` = ? AND `high_id` = ? 
+212	0.515776693	0.008692	212	212	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (?) ORDER BY ID FOR UPDATE 
+2519	0.513461716	0.086124	25190	25190	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? ORDER BY ID DESC LIMIT ? 
+2523	0.503646683	0.087859	25230	25230	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? AND ID > ? ORDER BY ID DESC LIMIT ? 
+208	0.437362992	0.006029	416	416	SELECT ID FROM `lc_groups` WHERE ID IN (...) ORDER BY ID FOR UPDATE 
+2539	0.434660306	0.079457	49011	49011	SELECT ID , `conversation` , `sender_id` FROM `lc_messages` WHERE ID IN (...) ORDER BY ID 
+2541	0.377558235	0.066195	5082	5082	SELECT `group_id` , ROLE FROM `lc_members` WHERE `user_id` = ? ORDER BY `group_id` DESC 
+2534	0.376393517	0.087553	40544	3524	SELECT ID FROM `lc_accounts` WHERE ( `username` = ? OR `LOCATE` ( ? , `nickname` ) > ? ) ORDER BY ID LIMIT ? OFFSET ? 
+2530	0.362812266	0.069487	20240	2530	SELECT IF ( `low_id` = ? , `high_id` , `low_id` ) FROM `lc_friends` WHERE `low_id` = ? OR `high_id` = ? 
+1309	0.30850836	0.09211	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) /* , ... */ 
+1309	0.258157046	0.050564	9995	9995	SELECT ID , `sender_id` , `client_id` , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ( `sender_id` , `client_id` ) IN ( (...) /* , ... */ ) 
+1371	0.221483725	0.048224	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) /* , ... */ 
+1815	0.221146325	0.043938	3630	3630	SELECT `group_id` , `joined_after` FROM `lc_members` WHERE `user_id` = ? 
+1303	0.156077323	0.046442	1303	1303	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (?) 
+3948	0.147084516	0	0	0	START TRANSACTION 
+1181	0.141865892	0.028672	4724	4724	SELECT `user_id` , `joined_after` FROM `lc_members` WHERE `group_id` = ? ORDER BY `user_id` 
+1182	0.105122925	0.024073	1182	1182	SELECT ID FROM `lc_groups` WHERE ID = ? 
+99	0.01387327	0.003761	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) 
+99	0.013146936	0.003262	99	99	SELECT ID , `sender_id` , `client_id` , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ( `sender_id` , `client_id` ) IN ( (...) ) 
+38	0.005102606	0.001097	38	38	SELECT `message_id` , MAX ( `delivered_at` IS NOT NULL ) , MAX ( `read_at` IS NOT NULL ) FROM `lc_deliveries` WHERE `message_id` IN (?) GROUP BY `message_id` 
+37	0.003691297	0.001033	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...)

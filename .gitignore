@@ -1,0 +1,40 @@
+# Local build and dependency output
+build/
+web/node_modules/
+web/dist/
+.stage4-deps/
+.local-deps/
+**/node_modules/
+**/__pycache__/
+.env
+.env.*
+!.env.example
+data/
+.labchat/
+*.log
+!benchmarks/runs/**/integration.log
+!benchmarks/runs/**/cluster-tests.log
+!benchmarks/runs/**/restart-tests.log
+
+# Generated profiling cache
+benchmarks/scripts/__pycache__/
+benchmarks/historical/scripts/__pycache__/
+
+examples/coroutines/monster_generator
+
+# Raw profiling captures; publish reports, SVGs and aggregate results instead.
+*.perf.data
+*.perf.data.*
+*.perf.script
+*.folded
+
+# Local credentials and agent state
+*.pem
+*.key
+*inbox-state*.json
+*cluster-session*.json
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

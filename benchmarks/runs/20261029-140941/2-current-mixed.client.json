@@ -1,0 +1,98 @@
+{
+  "completed": 1752,
+  "qps": 43.8,
+  "sent_chat": {
+    "chat_direct": 440,
+    "chat_room": 469
+  },
+  "unconfirmed_chat": 22,
+  "received_frames": 20873,
+  "errors": {},
+  "operations": {
+    "chat_direct": {
+      "completed": 436,
+      "errors": 0,
+      "qps": 10.9,
+      "p50_ms": 129.23,
+      "p95_ms": 5151.1,
+      "p99_ms": 5564.16
+    },
+    "chat_room": {
+      "completed": 451,
+      "errors": 0,
+      "qps": 11.28,
+      "p50_ms": 5205.38,
+      "p95_ms": 5605.22,
+      "p99_ms": 5685.3
+    },
+    "friend_list": {
+      "completed": 163,
+      "errors": 0,
+      "qps": 4.08,
+      "p50_ms": 1.11,
+      "p95_ms": 346.13,
+      "p99_ms": 5644.95
+    },
+    "friend_requests": {
+      "completed": 93,
+      "errors": 0,
+      "qps": 2.33,
+      "p50_ms": 0.43,
+      "p95_ms": 418.11,
+      "p99_ms": 5460.32
+    },
+    "heartbeat": {
+      "completed": 38,
+      "errors": 0,
+      "qps": 0.95,
+      "p50_ms": 0.28,
+      "p95_ms": 195.0,
+      "p99_ms": 4922.08
+    },
+    "history_direct": {
+      "completed": 99,
+      "errors": 0,
+      "qps": 2.48,
+      "p50_ms": 45.47,
+      "p95_ms": 207.57,
+      "p99_ms": 230.35
+    },
+    "history_room": {
+      "completed": 82,
+      "errors": 0,
+      "qps": 2.05,
+      "p50_ms": 46.71,
+      "p95_ms": 202.57,
+      "p99_ms": 5355.18
+    },
+    "room_invites": {
+      "completed": 84,
+      "errors": 0,
+      "qps": 2.1,
+      "p50_ms": 0.38,
+      "p95_ms": 196.27,
+      "p99_ms": 4963.75
+    },
+    "room_list": {
+      "completed": 117,
+      "errors": 0,
+      "qps": 2.92,
+      "p50_ms": 0.45,
+      "p95_ms": 234.59,
+      "p99_ms": 5126.99
+    },
+    "user_search": {
+      "completed": 189,
+      "errors": 0,
+      "qps": 4.72,
+      "p50_ms": 6.09,
+      "p95_ms": 345.91,
+      "p99_ms": 5493.16
+    }
+  },
+  "clients": 32,
+  "duration": 40.0,
+  "profile": "mixed",
+  "prefix": "bm202610291409412_",
+  "dead_clients": 0
+}

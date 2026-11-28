@@ -1,0 +1,82 @@
+samples=2759
+inclusive_sample_count	inclusive_percent	symbol
+2758	99.96%	clone3
+2758	99.96%	[unknown]
+2758	99.96%	start_thread
+1889	68.47%	labchat::coro::WorkerPool::worker_loop()
+718	26.02%	labchat::relay::client_loop(labchat::relay::client_loop(labchat::coro::UringExecutor&, std::shared_ptr<labchat::relay::Client>)::_ZN7labchat5relay11client_loopERNS_4coro13UringExecutorESt10shared_ptrINS0_6ClientEE.Frame*) [clone .actor]
+606	21.96%	labchat::coro::UringExecutor::completion_loop()
+358	12.98%	labchat::relay::writer_loop(labchat::relay::writer_loop(labchat::coro::UringExecutor&, std::shared_ptr<labchat::relay::Client>)::_ZN7labchat5relay11writer_loopERNS_4coro13UringExecutorESt10shared_ptrINS0_6ClientEE.Frame*) [clone .actor]
+329	11.92%	___pthread_mutex_lock
+313	11.34%	___pthread_cond_wait
+297	10.76%	__pthread_cond_wait_common
+278	10.08%	labchat::coro::Awaiter::await_resume()
+263	9.53%	labchat::relay::IoShard::dispatch_loop()
+259	9.39%	labchat::coro::UringExecutor::on_cqe(labchat::coro::CompletionTag*, int)
+230	8.34%	io_uring_wait_cqes
+229	8.30%	___pthread_mutex_unlock
+225	8.16%	__GI___futex_abstimed_wait_cancelable64
+221	8.01%	__futex_abstimed_wait_common
+221	8.01%	labchat::coro::WorkerPool::post(std::function<void ()>)
+216	7.83%	__futex_abstimed_wait_common64
+209	7.58%	labchat::relay::IoShard::run_ordered()
+197	7.14%	__GI___pthread_mutex_unlock_usercnt
+189	6.85%	labchat::coro::UringExecutor::maybe_release(labchat::coro::Operation*)
+175	6.34%	labchat::coro::Awaiter::await_suspend(std::__n4861::coroutine_handle<void>)
+170	6.16%	lll_mutex_unlock_optimized
+165	5.98%	labchat::coro::UringExecutor::submit(labchat::coro::Operation*)
+165	5.98%	labchat::coro::UringExecutor::post_resume(labchat::coro::Operation*)
+155	5.62%	std::_Function_handler<void (), labchat::relay::enqueue_frame(std::shared_ptr<labchat::relay::Client> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool)::{lambda()#1}>::_M_invoke(std::_Any_data const&)
+147	5.33%	labchat::relay::enqueue_frame(std::shared_ptr<labchat::relay::Client> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool)
+139	5.04%	labchat::relay::(anonymous namespace)::enqueue_frame_local(std::shared_ptr<labchat::relay::Client> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool)
+129	4.68%	operator new(unsigned long)
+120	4.35%	lll_mutex_lock_optimized
+112	4.06%	__GI___libc_malloc
+110	3.99%	std::_Hashtable<labchat::coro::Operation*, labchat::coro::Operation*, std::allocator<labchat::coro::Operation*>, std::__detail::_Identity, std::equal_to<labchat::coro::Operation*>, std::hash<labchat::coro::Operation*>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, true, true> >::_M_erase(std::integral_constant<bool, true>, labchat::coro::Operation* const&) [clone .isra.0]
+107	3.88%	___pthread_cond_signal
+94	3.41%	__GI___libc_read
+93	3.37%	__GI___libc_free
+89	3.23%	labchat::relay::IoShard::post_ordered(std::function<void ()>)
+77	2.79%	labchat::protocol::FrameDecoder::feed(std::span<std::byte const, 18446744073709551615ul>)
+71	2.57%	std::chrono::_V2::steady_clock::now()
+63	2.28%	tcache_get_n
+63	2.28%	tcache_get
+62	2.25%	labchat::coro::UringExecutor::post(std::function<void ()>)
+59	2.14%	labchat::relay::IoShard::post(std::function<void ()>)
+59	2.14%	__GI___clock_gettime
+55	1.99%	__GI___pthread_disable_asynccancel
+47	1.70%	labchat::coro::OperationPool::release(labchat::coro::Operation*)
+44	1.59%	labchat::coro::OperationPool::acquire()
+36	1.30%	labchat::coro::UringExecutor::async_send(int, void const*, unsigned long, int, int)
+35	1.27%	labchat::relay::writer_loop(labchat::coro::UringExecutor&, std::shared_ptr<labchat::relay::Client>)
+35	1.27%	__GI___libc_write
+35	1.27%	__condvar_dec_grefs
+33	1.20%	___pthread_cond_broadcast
+33	1.20%	futex_wake
+32	1.16%	__vdso_clock_gettime
+31	1.12%	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_assign(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+31	1.12%	__memcpy_avx_unaligned_erms
+27	0.98%	labchat::relay::(anonymous namespace)::parse_object(labchat::protocol::ChatFrame const&, std::unordered_map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, labchat::protocol::JsonValue, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, labchat::protocol::JsonValue> > >&, std::shared_ptr<labchat::relay::Client> const&) [clone .constprop.0]
+26	0.94%	_int_free
+23	0.83%	std::_Function_handler<void (), labchat::relay::enqueue_frame(std::shared_ptr<labchat::relay::Client> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool)::{lambda()#1}>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+22	0.80%	pthread_mutex_lock@plt
+22	0.80%	labchat::coro::UringExecutor::spawn(labchat::coro::Task<void>)
+20	0.72%	labchat::protocol::parse_json_object(std::basic_string_view<char, std::char_traits<char> >, std::unordered_map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, labchat::protocol::JsonValue, std::hash<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::equal_to<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, labchat::protocol::JsonValue> > >&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)
+20	0.72%	std::vector<labchat::protocol::ChatFrame, std::allocator<labchat::protocol::ChatFrame> >::~vector()
+20	0.72%	__condvar_quiesce_and_switch_g1
+20	0.72%	__GI___lll_lock_wake
+20	0.72%	std::mutex::lock()
+20	0.72%	void std::deque<std::function<void ()>, std::allocator<std::function<void ()> > >::_M_push_back_aux<std::function<void ()> >(std::function<void ()>&&)
+18	0.65%	std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count(std::__shared_count<(__gnu_cxx::_Lock_policy)2> const&)
+18	0.65%	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_dispose()
+17	0.62%	operator delete(void*, unsigned long)
+16	0.58%	labchat::relay::IoShard::update_queue_high_watermark()
+15	0.54%	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release()
+14	0.51%	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >& std::deque<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::emplace_back<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&&) [clone .isra.0]
+13	0.47%	std::condition_variable::notify_all()
+13	0.47%	labchat::relay::(anonymous namespace)::make_frame(labchat::protocol::MessageType, unsigned long, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >)
+12	0.43%	std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const
+12	0.43%	operator delete(void*)
+12	0.43%	std::_Function_handler<void (), labchat::coro::UringExecutor::post_resume(labchat::coro::Operation*)::{lambda()#1}>::_M_invoke(std::_Any_data const&)
+12	0.43%	pthread_cond_wait@plt
+11	0.40%	pthread_cond_broadcast@plt

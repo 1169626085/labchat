@@ -1,0 +1,13 @@
+{
+  "all_owned_processes_stopped": true,
+  "temporary_data_removed": true,
+  "ports_closed": {
+    "13308": true,
+    "16379": true,
+    "19999": true,
+    "18787": true,
+    "19996": true,
+    "19998": true,
+    "18788": true
+  }
+}

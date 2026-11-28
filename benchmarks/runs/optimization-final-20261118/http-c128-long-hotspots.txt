@@ -1,0 +1,82 @@
+samples=2600
+inclusive_sample_count	inclusive_percent	symbol
+2596	99.85%	[unknown] (/home/qing/7.labchat/build/server/labchat (deleted))
+551	21.19%	[unknown]
+519	19.96%	__GI___libc_malloc
+424	16.31%	operator new(unsigned long)
+282	10.85%	_int_malloc
+245	9.42%	__GI___libc_free
+159	6.12%	_int_free
+129	4.96%	malloc_consolidate
+102	3.92%	tcache_get_n
+102	3.92%	tcache_get
+94	3.62%	__pthread_cond_wait_common
+85	3.27%	__memcpy_avx_unaligned_erms
+75	2.88%	___pthread_cond_wait
+65	2.50%	__GI___futex_abstimed_wait_cancelable64
+64	2.46%	SHA256
+63	2.42%	EVP_Q_digest
+63	2.42%	__futex_abstimed_wait_common
+62	2.38%	__futex_abstimed_wait_common64
+59	2.27%	___pthread_mutex_lock
+55	2.12%	mysql_store_result
+54	2.08%	mysql_real_query
+49	1.88%	__libc_calloc
+43	1.65%	unlink_chunk
+40	1.54%	EVP_MD_fetch
+36	1.38%	___pthread_mutex_unlock
+33	1.27%	__memcmp_avx2_movbe
+29	1.12%	__GI___pthread_mutex_unlock_usercnt
+27	1.04%	std::chrono::_V2::steady_clock::now()
+26	1.00%	__GI___poll
+25	0.96%	___pthread_cond_clockwait64
+25	0.96%	lll_mutex_unlock_optimized
+23	0.88%	lll_mutex_lock_optimized
+22	0.85%	_int_free_merge_chunk
+22	0.85%	EVP_Digest
+21	0.81%	std::_Rb_tree_increment(std::_Rb_tree_node_base const*)
+21	0.81%	__strlen_avx2
+20	0.77%	__GI___pthread_disable_asynccancel
+19	0.73%	io_uring_wait_cqes
+18	0.69%	__GI___clock_gettime
+18	0.69%	arena_for_chunk
+16	0.62%	heap_for_ptr
+16	0.62%	___pthread_cond_signal
+15	0.58%	std::_Rb_tree_increment(std::_Rb_tree_node_base*)
+15	0.58%	_int_free_create_chunk
+15	0.58%	_int_free_maybe_consolidate
+14	0.54%	tcache_put
+13	0.50%	mysql_free_result
+12	0.46%	__GI_____strtoul_l_internal
+12	0.46%	__libc_send
+12	0.46%	operator delete(void*, unsigned long)
+11	0.42%	__vdso_clock_gettime
+11	0.42%	OPENSSL_LH_retrieve
+10	0.38%	std::_Rb_tree_insert_and_rebalance(bool, std::_Rb_tree_node_base*, std::_Rb_tree_node_base*, std::_Rb_tree_node_base&)
+10	0.38%	__condvar_dec_grefs
+10	0.38%	__localeconv
+9	0.35%	mysql_affected_rows
+9	0.35%	__GI___libc_write
+9	0.35%	operator delete(void*)
+8	0.31%	__GI___isoc23_strtoul
+8	0.31%	__libc_recv
+6	0.23%	__pthread_rwlock_rdlock_full64
+6	0.23%	___pthread_rwlock_rdlock
+6	0.23%	mysql_fetch_lengths
+6	0.23%	operator delete(void*)@plt
+5	0.19%	___pthread_cond_broadcast
+5	0.19%	CRYPTO_THREAD_read_lock
+5	0.19%	mysql_fetch_row
+5	0.19%	__GI___libc_read
+5	0.19%	__GI___lll_lock_wait
+5	0.19%	checked_request2size
+5	0.19%	SHA256_Update
+5	0.19%	malloc@plt
+5	0.19%	__pthread_once_slow
+5	0.19%	futex_wake
+4	0.15%	__GI___pthread_enable_asynccancel
+4	0.15%	__pthread_mutex_cond_lock
+4	0.15%	pthread_cond_wait@plt
+4	0.15%	__condvar_acquire_lock
+4	0.15%	__tls_get_addr
+4	0.15%	__once_proxy

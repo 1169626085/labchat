@@ -1,0 +1,179 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-qw7qv8n5/platform-default.json",
+  "transport": "tcp",
+  "scenario": "history",
+  "concurrency": 32,
+  "seconds": 8,
+  "history_limit": 50,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 8.078965113,
+  "requests": 3865,
+  "successful_requests": 3865,
+  "failed_requests": 0,
+  "success_qps": 478.4028580319975,
+  "failure_rate": 0,
+  "latency": {
+    "count": 3865,
+    "p50_ms": 66.054,
+    "p95_ms": 72.024,
+    "p99_ms": 76.125,
+    "max_ms": 101.0977640000001,
+    "mean_ms": 66.55544498344109
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "history_private": {
+      "count": 3865,
+      "p50_ms": 66.054,
+      "p95_ms": 72.024,
+      "p99_ms": 76.125,
+      "max_ms": 101.0977640000001,
+      "mean_ms": 66.55544498344109
+    }
+  },
+  "errors": {},
+  "sent_messages": 0,
+  "message_qps": 0,
+  "message_events": 0,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.1689065345515869,
+  "client_eventloop_p99_ms": 10.993663,
+  "client_rss_mib": 188.32421875,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 5.2729,
+      "peak_rss_mib": 241.28125
+    },
+    "redis": {
+      "cpu_cores": 0.0025,
+      "peak_rss_mib": 13.5703125
+    },
+    "server": {
+      "cpu_cores": 2.7933,
+      "peak_rss_mib": 21.3125
+    },
+    "gateway": {
+      "cpu_cores": 0.0012,
+      "peak_rss_mib": 268.62890625
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "1332266": 0.0,
+    "1332267": 0.03,
+    "1332268": 0.02,
+    "1332269": 0.03,
+    "1332270": 0.04,
+    "1332271": 0.03,
+    "1332272": 0.03,
+    "1332273": 0.03,
+    "1332274": 0.03,
+    "1332275": 0.03,
+    "1332276": 0.03,
+    "1332277": 0.03,
+    "1332278": 0.02,
+    "1332279": 0.11,
+    "1332280": 0.06,
+    "1332281": 0.03,
+    "1332282": 0.02,
+    "1332283": 0.03,
+    "1332284": 0.02,
+    "1332285": 0.02,
+    "1332286": 0.03,
+    "1332287": 0.02,
+    "1332288": 0.02,
+    "1332289": 0.02,
+    "1332290": 0.03,
+    "1332291": 0.03,
+    "1332292": 0.03,
+    "1332293": 0.1,
+    "1332294": 0.06,
+    "1332303": 0.0,
+    "1332304": 2.67,
+    "1332305": 2.65,
+    "1332306": 2.68,
+    "1332307": 2.67,
+    "1332308": 2.67,
+    "1332309": 2.68,
+    "1332310": 2.67,
+    "1332311": 2.65
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 79,
+    "futex_do_wait": 1974,
+    "io_cqring_wait": 156,
+    "do_wait_intr_irq": 155,
+    "poll_schedule_timeout.constprop.0": 317,
+    "0": 321
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 215323702,
+    "Com_commit": 0,
+    "Com_insert": 0,
+    "Com_rollback": 3865,
+    "Com_select": 394230,
+    "Com_update": 0,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 0,
+    "Innodb_row_lock_waits": 0,
+    "Questions": 405827,
+    "Threads_running": 0
+  },
+  "persisted_messages": 0,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 35980,
+      "completed": 35980,
+      "failed": 0,
+      "rejected": 95141,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 256,
+      "peakActive": 96
+    }
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 35980,
+      "completed": 35980,
+      "failed": 0,
+      "rejected": 95141,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 256,
+      "peakActive": 96
+    }
+  },
+  "gateway_sampled_peaks": {
+    "active": 0,
+    "queued": 0
+  },
+  "health_sampling_errors": [],
+  "batch_checkpoint": {
+    "batches": 4000,
+    "messages": 20521,
+    "max_batch": 8
+  },
+  "server_configuration_label": "default"
+}

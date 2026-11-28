@@ -1,0 +1,6 @@
+{
+  "lc_accounts": 16,
+  "lc_messages": 600,
+  "lc_deliveries": 1000,
+  "unread_count_explain_tsv": "1\tSIMPLE\td\tref\tPRIMARY,inbox\tinbox\t8\tconst\t1\tUsing index condition; Using where\n1\tSIMPLE\tm\teq_ref\tPRIMARY,history\tPRIMARY\t8\tplatform_capacity_test.d.message_id\t1\tUsing where"
+}

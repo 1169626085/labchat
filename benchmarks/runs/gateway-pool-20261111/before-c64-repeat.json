@@ -1,0 +1,214 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-43jr3an9/platform-default.json",
+  "transport": "http",
+  "scenario": "mixed",
+  "concurrency": 64,
+  "seconds": 15,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 15.084309881000001,
+  "requests": 71478,
+  "successful_requests": 15451,
+  "failed_requests": 56027,
+  "success_qps": 1024.309373242317,
+  "failure_rate": 0.783835585774644,
+  "latency": {
+    "count": 15451,
+    "p50_ms": 20.895,
+    "p95_ms": 38.529,
+    "p99_ms": 49.214,
+    "max_ms": 78.65927599999986,
+    "mean_ms": 23.559284224645637
+  },
+  "failed_latency": {
+    "count": 56027,
+    "p50_ms": 0.375,
+    "p95_ms": 1.025,
+    "p99_ms": 1.8,
+    "max_ms": 6.714258999999856,
+    "mean_ms": 0.4633770549734958
+  },
+  "operations": {
+    "send_private": {
+      "count": 2482,
+      "p50_ms": 32.413,
+      "p95_ms": 45.47,
+      "p99_ms": 54.639,
+      "max_ms": 78.65927599999986,
+      "mean_ms": 33.15963800241739
+    },
+    "user_search": {
+      "count": 1530,
+      "p50_ms": 16.351,
+      "p95_ms": 28.952,
+      "p99_ms": 34.758,
+      "max_ms": 57.846708000000035,
+      "mean_ms": 17.421685028104598
+    },
+    "friend_list": {
+      "count": 1623,
+      "p50_ms": 15.842,
+      "p95_ms": 28.515,
+      "p99_ms": 34.48,
+      "max_ms": 58.38481200000001,
+      "mean_ms": 16.869690535428205
+    },
+    "group_list": {
+      "count": 1427,
+      "p50_ms": 16.184,
+      "p95_ms": 28.106,
+      "p99_ms": 35.265,
+      "max_ms": 58.08870000000002,
+      "mean_ms": 17.0388663917309
+    },
+    "history_group": {
+      "count": 1549,
+      "p50_ms": 17.214,
+      "p95_ms": 31.292,
+      "p99_ms": 36.279,
+      "max_ms": 56.42277499999909,
+      "mean_ms": 18.281662503550706
+    },
+    "inbox": {
+      "count": 1377,
+      "p50_ms": 18.784,
+      "p95_ms": 30.109,
+      "p99_ms": 37.219,
+      "max_ms": 61.44263499999943,
+      "mean_ms": 19.423497977487294
+    },
+    "history_private": {
+      "count": 1515,
+      "p50_ms": 18.171,
+      "p95_ms": 26.785,
+      "p99_ms": 35.603,
+      "max_ms": 61.34232999999995,
+      "mean_ms": 17.655139236303626
+    },
+    "send_group": {
+      "count": 2941,
+      "p50_ms": 32.386,
+      "p95_ms": 45.466,
+      "p99_ms": 53.986,
+      "max_ms": 76.48306800000137,
+      "mean_ms": 32.913338447806844
+    },
+    "ack": {
+      "count": 1007,
+      "p50_ms": 23.361,
+      "p95_ms": 36.432,
+      "p99_ms": 43.354,
+      "max_ms": 57.38756099999955,
+      "mean_ms": 24.580947973187666
+    }
+  },
+  "errors": {
+    "history_private:REQUEST_FAILED:请求过多，请稍后重试": 5497,
+    "history_group:REQUEST_FAILED:请求过多，请稍后重试": 5462,
+    "friend_list:REQUEST_FAILED:请求过多，请稍后重试": 5388,
+    "user_search:REQUEST_FAILED:请求过多，请稍后重试": 5483,
+    "group_list:REQUEST_FAILED:请求过多，请稍后重试": 5586,
+    "inbox:REQUEST_FAILED:请求过多，请稍后重试": 5639,
+    "send_private:REQUEST_FAILED:请求过多，请稍后重试": 11543,
+    "send_group:REQUEST_FAILED:请求过多，请稍后重试": 11085,
+    "ack:REQUEST_FAILED:请求过多，请稍后重试": 344
+  },
+  "sent_messages": 5423,
+  "message_qps": 359.5126354988729,
+  "message_events": 11305,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.4494112129411245,
+  "client_eventloop_p99_ms": 11.051007,
+  "client_rss_mib": 133.36328125,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 1.4557,
+      "peak_rss_mib": 285.10546875
+    },
+    "redis": {
+      "cpu_cores": 0.0007,
+      "peak_rss_mib": 13.4453125
+    },
+    "server": {
+      "cpu_cores": 0.9217,
+      "peak_rss_mib": 19.43359375
+    },
+    "gateway": {
+      "cpu_cores": 0.3566,
+      "peak_rss_mib": 154.8203125
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "143561": 0.01,
+    "143562": 0.21,
+    "143563": 0.21,
+    "143564": 0.23,
+    "143565": 0.22,
+    "143566": 0.22,
+    "143567": 0.21,
+    "143568": 0.22,
+    "143569": 0.21,
+    "143570": 0.21,
+    "143571": 0.21,
+    "143572": 0.21,
+    "143573": 0.22,
+    "143574": 0.84,
+    "143575": 0.63,
+    "143576": 0.0,
+    "143577": 0.0,
+    "143578": 0.0,
+    "143579": 0.0,
+    "143580": 0.0,
+    "143581": 0.0,
+    "143582": 0.0,
+    "143583": 0.0,
+    "143584": 0.0,
+    "143585": 0.0,
+    "143586": 0.0,
+    "143587": 0.0,
+    "143588": 0.0,
+    "143589": 0.0,
+    "143598": 2.38,
+    "143599": 0.96,
+    "143600": 0.89,
+    "143601": 0.93,
+    "143602": 0.92,
+    "143603": 0.94,
+    "143604": 0.85,
+    "143605": 0.98,
+    "143606": 0.98
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 147,
+    "futex_do_wait": 4473,
+    "io_cqring_wait": 285,
+    "do_wait_intr_irq": 286,
+    "poll_schedule_timeout.constprop.0": 219,
+    "0": 214
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 97347084,
+    "Com_commit": 1943,
+    "Com_insert": 10846,
+    "Com_rollback": 9021,
+    "Com_select": 203187,
+    "Com_update": 12218,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 159,
+    "Innodb_row_lock_waits": 28,
+    "Questions": 264568,
+    "Threads_running": 0
+  },
+  "persisted_messages": 5423,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2
+  }
+}

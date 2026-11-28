@@ -1,0 +1,6 @@
+{
+  "setup": true,
+  "transport": "tcp",
+  "accounts": 16,
+  "prefix": "capmwm3v0w0"
+}

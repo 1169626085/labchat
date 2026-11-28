@@ -1,0 +1,6 @@
+333345	31.435580527	8.789474	333643	333625	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+303222	28.403811888	5.627344	303456	303449	SELECT `delivered_at` IS NOT NULL , `read_at` IS NOT NULL FROM `lc_deliveries` WHERE `message_id` = ? LIMIT ? 
+30424	5.080499572	0.88376	304240	304240	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? ORDER BY ID DESC LIMIT ? 
+30429	1.195404514	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+30426	1.101746609	0	0	0	ROLLBACK 
+30426	1.048924715	0	0	0	START TRANSACTION

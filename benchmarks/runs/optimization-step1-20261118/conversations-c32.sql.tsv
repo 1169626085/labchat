@@ -1,0 +1,7 @@
+37955	7.786935023	1.180299	1733150	37967	SELECT COUNT ( * ) FROM `lc_deliveries` `d` JOIN `lc_messages` `m` ON `m` . `id` = `d` . `message_id` WHERE `d` . `user_id` = ? AND `d` . `read_at` IS NULL AND `m` . `conversation` = ? AND `m` . `id` > ? 
+37881	5.336566903	1.198045	25273	25272	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? AND ID > ? ORDER BY ID DESC LIMIT ? 
+25297	2.787908764	0.810727	25304	25301	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (?) 
+12663	1.507837775	0.332731	12667	12667	SELECT `message_id` , MAX ( `delivered_at` IS NOT NULL ) , MAX ( `read_at` IS NOT NULL ) FROM `lc_deliveries` WHERE `message_id` IN (?) GROUP BY `message_id` 
+12666	1.481169767	0.311765	101344	12668	SELECT IF ( `low_id` = ? , `high_id` , `low_id` ) FROM `lc_friends` WHERE `low_id` = ? OR `high_id` = ? 
+12655	1.434347016	0.414305	12658	12658	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+12673	1.335257896	0.263178	25346	25346	SELECT `group_id` , `joined_after` FROM `lc_members` WHERE `user_id` = ?

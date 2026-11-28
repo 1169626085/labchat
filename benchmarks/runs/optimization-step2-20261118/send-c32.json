@@ -1,0 +1,178 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-b2t_0rty/platform-default.json",
+  "transport": "tcp",
+  "scenario": "send",
+  "concurrency": 32,
+  "seconds": 4,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 4.065153903,
+  "requests": 1694,
+  "successful_requests": 1694,
+  "failed_requests": 0,
+  "success_qps": 416.712390335299,
+  "failure_rate": 0,
+  "latency": {
+    "count": 1694,
+    "p50_ms": 79.873,
+    "p95_ms": 100.019,
+    "p99_ms": 108.051,
+    "max_ms": 124.95698800000002,
+    "mean_ms": 76.230777233176
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "send_private": {
+      "count": 1694,
+      "p50_ms": 79.873,
+      "p95_ms": 100.019,
+      "p99_ms": 108.051,
+      "max_ms": 124.95698800000002,
+      "mean_ms": 76.230777233176
+    }
+  },
+  "errors": {},
+  "sent_messages": 1694,
+  "message_qps": 416.712390335299,
+  "message_events": 1694,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.06220453297312715,
+  "client_eventloop_p99_ms": 10.657791,
+  "client_rss_mib": 73.25,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 0.4715,
+      "peak_rss_mib": 229.515625
+    },
+    "redis": {
+      "cpu_cores": 0.0025,
+      "peak_rss_mib": 13.59375
+    },
+    "server": {
+      "cpu_cores": 0.3414,
+      "peak_rss_mib": 20.5859375
+    },
+    "gateway": {
+      "cpu_cores": 0.0025,
+      "peak_rss_mib": 118.85546875
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "1343159": 0.0,
+    "1343160": 0.01,
+    "1343161": 0.01,
+    "1343162": 0.01,
+    "1343163": 0.01,
+    "1343164": 0.01,
+    "1343165": 0.02,
+    "1343166": 0.02,
+    "1343167": 0.02,
+    "1343168": 0.01,
+    "1343169": 0.01,
+    "1343170": 0.01,
+    "1343171": 0.01,
+    "1343172": 0.06,
+    "1343173": 0.04,
+    "1343174": 0.02,
+    "1343175": 0.01,
+    "1343176": 0.01,
+    "1343177": 0.01,
+    "1343178": 0.01,
+    "1343179": 0.01,
+    "1343180": 0.01,
+    "1343181": 0.01,
+    "1343182": 0.02,
+    "1343183": 0.01,
+    "1343184": 0.02,
+    "1343185": 0.02,
+    "1343186": 0.05,
+    "1343187": 0.05,
+    "1343196": 0.6,
+    "1343197": 0.03,
+    "1343198": 0.03,
+    "1343199": 0.03,
+    "1343200": 0.03,
+    "1343201": 0.03,
+    "1343202": 0.02,
+    "1343203": 0.03,
+    "1343204": 0.03
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 40,
+    "futex_do_wait": 1287,
+    "io_cqring_wait": 80,
+    "do_wait_intr_irq": 79,
+    "0": 13,
+    "poll_schedule_timeout.constprop.0": 21
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 7921815,
+    "Com_commit": 212,
+    "Com_insert": 5082,
+    "Com_rollback": 0,
+    "Com_select": 16940,
+    "Com_update": 0,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 0,
+    "Innodb_row_lock_waits": 0,
+    "Questions": 24354,
+    "Threads_running": 0
+  },
+  "persisted_messages": 1694,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_sampled_peaks": {
+    "active": 0,
+    "queued": 0
+  },
+  "health_sampling_errors": [],
+  "batch_checkpoint": {
+    "batches": 800,
+    "messages": 2144,
+    "max_batch": 8
+  },
+  "server_configuration_label": "default"
+}

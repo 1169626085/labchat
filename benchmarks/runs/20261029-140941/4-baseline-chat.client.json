@@ -1,0 +1,65 @@
+{
+  "completed": 279,
+  "qps": 11.16,
+  "sent_chat": {
+    "chat_room": 127,
+    "chat_direct": 138
+  },
+  "unconfirmed_chat": 53,
+  "received_frames": 3401,
+  "errors": {
+    "history_room": 2,
+    "history_room:TimeoutError": 2,
+    "heartbeat": 2,
+    "heartbeat:TimeoutError": 2,
+    "chat_backlog": 24,
+    "chat_backlog:TimeoutError": 24
+  },
+  "operations": {
+    "chat_backlog": {
+      "completed": 0,
+      "errors": 24,
+      "qps": 0.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.0
+    },
+    "chat_direct": {
+      "completed": 131,
+      "errors": 0,
+      "qps": 5.24,
+      "p50_ms": 469.28,
+      "p95_ms": 2446.74,
+      "p99_ms": 7282.97
+    },
+    "chat_room": {
+      "completed": 81,
+      "errors": 0,
+      "qps": 3.24,
+      "p50_ms": 7102.0,
+      "p95_ms": 16946.56,
+      "p99_ms": 19068.08
+    },
+    "heartbeat": {
+      "completed": 35,
+      "errors": 2,
+      "qps": 1.4,
+      "p50_ms": 41.78,
+      "p95_ms": 1082.59,
+      "p99_ms": 1302.33
+    },
+    "history_room": {
+      "completed": 32,
+      "errors": 2,
+      "qps": 1.28,
+      "p50_ms": 211.28,
+      "p95_ms": 1687.24,
+      "p99_ms": 1830.85
+    }
+  },
+  "clients": 32,
+  "duration": 25.0,
+  "profile": "chat",
+  "prefix": "bm202610291409414_",
+  "dead_clients": 28
+}

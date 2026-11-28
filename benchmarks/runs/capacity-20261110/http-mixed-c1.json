@@ -1,0 +1,181 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-zjqjo3ez/platform-default.json",
+  "transport": "http",
+  "scenario": "mixed",
+  "concurrency": 1,
+  "seconds": 15,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 15.006556472,
+  "requests": 2721,
+  "successful_requests": 2721,
+  "failed_requests": 0,
+  "success_qps": 181.32074504080805,
+  "failure_rate": 0,
+  "latency": {
+    "count": 2721,
+    "p50_ms": 3.205,
+    "p95_ms": 11.773,
+    "p99_ms": 13.038,
+    "max_ms": 31.627683999999135,
+    "mean_ms": 5.512032570011022
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "send_private": {
+      "count": 545,
+      "p50_ms": 10.381,
+      "p95_ms": 11.976,
+      "p99_ms": 13.087,
+      "max_ms": 31.627683999999135,
+      "mean_ms": 10.559255842201846
+    },
+    "send_group": {
+      "count": 544,
+      "p50_ms": 11.098,
+      "p95_ms": 12.596,
+      "p99_ms": 14.226,
+      "max_ms": 26.807353999999577,
+      "mean_ms": 11.248713360294092
+    },
+    "history_private": {
+      "count": 272,
+      "p50_ms": 3.723,
+      "p95_ms": 4.822,
+      "p99_ms": 5.26,
+      "max_ms": 5.6035960000008345,
+      "mean_ms": 3.8668989338235114
+    },
+    "history_group": {
+      "count": 272,
+      "p50_ms": 2.202,
+      "p95_ms": 2.922,
+      "p99_ms": 3.289,
+      "max_ms": 3.676256000000649,
+      "mean_ms": 2.279010536764658
+    },
+    "friend_list": {
+      "count": 272,
+      "p50_ms": 1.04,
+      "p95_ms": 1.398,
+      "p99_ms": 1.687,
+      "max_ms": 3.4884350000002087,
+      "mean_ms": 1.0991793492647148
+    },
+    "user_search": {
+      "count": 272,
+      "p50_ms": 1.987,
+      "p95_ms": 2.727,
+      "p99_ms": 3.177,
+      "max_ms": 3.538180999999895,
+      "mean_ms": 2.0662969705882674
+    },
+    "group_list": {
+      "count": 272,
+      "p50_ms": 1.146,
+      "p95_ms": 1.556,
+      "p99_ms": 1.853,
+      "max_ms": 2.4327129999999784,
+      "mean_ms": 1.1918737316176657
+    },
+    "inbox": {
+      "count": 272,
+      "p50_ms": 0.956,
+      "p95_ms": 1.253,
+      "p99_ms": 1.487,
+      "max_ms": 1.6897699999999531,
+      "mean_ms": 0.9825718051470377
+    }
+  },
+  "errors": {},
+  "sent_messages": 1089,
+  "message_qps": 72.56828054003674,
+  "message_events": 2177,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.06449980725464863,
+  "client_eventloop_p99_ms": 10.960895,
+  "client_rss_mib": 78.29296875,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 0.1912,
+      "peak_rss_mib": 222.89453125
+    },
+    "redis": {
+      "cpu_cores": 0.0007,
+      "peak_rss_mib": 13.51953125
+    },
+    "server": {
+      "cpu_cores": 0.1319,
+      "peak_rss_mib": 16.7578125
+    },
+    "gateway": {
+      "cpu_cores": 0.0713,
+      "peak_rss_mib": 151.84375
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "82951": 0.0,
+    "82952": 0.0,
+    "82953": 0.0,
+    "82954": 0.0,
+    "82955": 0.0,
+    "82956": 0.0,
+    "82957": 0.0,
+    "82958": 0.0,
+    "82959": 0.0,
+    "82960": 0.0,
+    "82961": 0.0,
+    "82962": 0.0,
+    "82963": 0.0,
+    "82964": 0.0,
+    "82965": 0.0,
+    "82966": 0.03,
+    "82967": 0.03,
+    "82968": 0.03,
+    "82969": 0.03,
+    "82970": 0.03,
+    "82971": 0.04,
+    "82972": 0.04,
+    "82973": 0.03,
+    "82974": 0.03,
+    "82975": 0.04,
+    "82976": 0.03,
+    "82977": 0.03,
+    "82978": 0.12,
+    "82979": 0.1,
+    "82988": 0.54,
+    "82989": 0.08,
+    "82990": 0.08,
+    "82991": 0.08,
+    "82992": 0.09,
+    "82993": 0.08,
+    "82994": 0.09,
+    "82995": 0.08,
+    "82996": 0.1
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 147,
+    "futex_do_wait": 4762,
+    "io_cqring_wait": 294,
+    "do_wait_intr_irq": 292,
+    "poll_schedule_timeout.constprop.0": 53,
+    "0": 38
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 15162030,
+    "Com_commit": 1089,
+    "Com_insert": 2178,
+    "Com_rollback": 1632,
+    "Com_select": 28570,
+    "Com_update": 0,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 0,
+    "Innodb_row_lock_waits": 0,
+    "Questions": 40002,
+    "Threads_running": 0
+  },
+  "persisted_messages": 1089,
+  "persistence_matches_delivered": true
+}

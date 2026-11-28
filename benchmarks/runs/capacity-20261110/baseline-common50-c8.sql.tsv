@@ -1,0 +1,1 @@
+1820	4.529267468	0.100847	0	0	INSERT INTO `messages` ( ID , `room_id` , `sender_id` , `recipient_id` , BODY ) VALUES (...)

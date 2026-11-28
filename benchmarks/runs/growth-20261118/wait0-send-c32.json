@@ -1,0 +1,178 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-qw7qv8n5/platform-wait0.json",
+  "transport": "tcp",
+  "scenario": "send",
+  "concurrency": 32,
+  "seconds": 8,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 8.073605202,
+  "requests": 4193,
+  "successful_requests": 4193,
+  "failed_requests": 0,
+  "success_qps": 519.3466729041082,
+  "failure_rate": 0,
+  "latency": {
+    "count": 4193,
+    "p50_ms": 64.481,
+    "p95_ms": 83.915,
+    "p99_ms": 92.137,
+    "max_ms": 116.43564100000003,
+    "mean_ms": 61.317000373002564
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "send_private": {
+      "count": 4193,
+      "p50_ms": 64.481,
+      "p95_ms": 83.915,
+      "p99_ms": 92.137,
+      "max_ms": 116.43564100000003,
+      "mean_ms": 61.317000373002564
+    }
+  },
+  "errors": {},
+  "sent_messages": 4193,
+  "message_qps": 519.3466729041082,
+  "message_events": 4193,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.0725088712357377,
+  "client_eventloop_p99_ms": 10.919935,
+  "client_rss_mib": 73.51171875,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 0.5518,
+      "peak_rss_mib": 266.05078125
+    },
+    "redis": {
+      "cpu_cores": 0.0012,
+      "peak_rss_mib": 13.59765625
+    },
+    "server": {
+      "cpu_cores": 0.4058,
+      "peak_rss_mib": 16.45703125
+    },
+    "gateway": {
+      "cpu_cores": 0.0037,
+      "peak_rss_mib": 121.171875
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "1333529": 0.0,
+    "1333530": 0.03,
+    "1333531": 0.03,
+    "1333532": 0.02,
+    "1333533": 0.02,
+    "1333534": 0.02,
+    "1333535": 0.02,
+    "1333536": 0.02,
+    "1333537": 0.03,
+    "1333538": 0.03,
+    "1333539": 0.02,
+    "1333540": 0.03,
+    "1333541": 0.03,
+    "1333542": 0.13,
+    "1333543": 0.1,
+    "1333544": 0.04,
+    "1333545": 0.02,
+    "1333546": 0.03,
+    "1333547": 0.03,
+    "1333548": 0.03,
+    "1333549": 0.03,
+    "1333550": 0.02,
+    "1333551": 0.03,
+    "1333552": 0.03,
+    "1333553": 0.04,
+    "1333554": 0.03,
+    "1333555": 0.03,
+    "1333556": 0.14,
+    "1333557": 0.1,
+    "1333566": 1.45,
+    "1333567": 0.07,
+    "1333568": 0.06,
+    "1333569": 0.06,
+    "1333570": 0.05,
+    "1333571": 0.06,
+    "1333572": 0.06,
+    "1333573": 0.06,
+    "1333574": 0.05
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 79,
+    "futex_do_wait": 2510,
+    "io_cqring_wait": 156,
+    "do_wait_intr_irq": 156,
+    "poll_schedule_timeout.constprop.0": 57,
+    "0": 44
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 18494110,
+    "Com_commit": 1049,
+    "Com_insert": 8386,
+    "Com_rollback": 0,
+    "Com_select": 41930,
+    "Com_update": 0,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 0,
+    "Innodb_row_lock_waits": 0,
+    "Questions": 57658,
+    "Threads_running": 0
+  },
+  "persisted_messages": 4193,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 1,
+      "completed": 1,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 1
+    }
+  },
+  "gateway_sampled_peaks": {
+    "active": 0,
+    "queued": 0
+  },
+  "health_sampling_errors": [],
+  "batch_checkpoint": {
+    "batches": 1700,
+    "messages": 4893,
+    "max_batch": 7
+  },
+  "server_configuration_label": "wait0"
+}

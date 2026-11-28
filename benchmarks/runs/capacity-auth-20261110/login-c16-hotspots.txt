@@ -1,0 +1,70 @@
+samples=11872
+inclusive_sample_count	inclusive_percent	symbol
+11744	98.92%	[unknown]
+11542	97.22%	start_thread
+11542	97.22%	clone3
+11541	97.21%	labchat::storage::DatabaseThreadPool::worker_loop()
+11540	97.20%	std::__future_base::_Task_state<labchat::storage::DatabaseThreadPool::submit<labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}>(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}&&)::{lambda()#2}, std::allocator<int>, void ()>::_M_run()
+11540	97.20%	__pthread_once_slow
+11540	97.20%	std::__future_base::_Task_state<labchat::storage::DatabaseThreadPool::submit<labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}>(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}&&)::{lambda()#1}, std::allocator<int>, void ()>::_M_run()
+11540	97.20%	std::_Function_handler<std::unique_ptr<std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter> (), std::__future_base::_Task_setter<std::unique_ptr<std::__future_base::_Result<void>, std::__future_base::_Result_base::_Deleter>, std::__future_base::_Task_state<labchat::storage::DatabaseThreadPool::submit<labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}>(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}&&)::{lambda()#2}, std::allocator<int>, void ()>::_M_run()::{lambda()#1}, void> >::_M_invoke(std::_Any_data const&)
+11540	97.20%	std::__future_base::_State_baseV2::_M_do_set(std::function<std::unique_ptr<std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter> ()>*, bool*)
+11539	97.20%	labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}::operator()() const
+11539	97.20%	std::_Function_handler<std::unique_ptr<std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter> (), std::__future_base::_Task_setter<std::unique_ptr<std::__future_base::_Result<void>, std::__future_base::_Result_base::_Deleter>, std::__future_base::_Task_state<labchat::storage::DatabaseThreadPool::submit<labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}>(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}&&)::{lambda()#1}, std::allocator<int>, void ()>::_M_run()::{lambda()#1}, void> >::_M_invoke(std::_Any_data const&)
+11537	97.18%	labchat::platform::Service::auth(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool, long, unsigned long, double, std::allocator, nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+11537	97.18%	labchat::platform::Service::request(nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool, long, unsigned long, double, std::allocator, nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void> const&)
+11532	97.14%	labchat::platform::verify_secret(std::basic_string_view<char, std::char_traits<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+11531	97.13%	PKCS5_PBKDF2_HMAC
+6636	55.90%	HMAC_Final
+5378	45.30%	EVP_MD_CTX_copy_ex
+5125	43.17%	EVP_DigestFinal_ex
+4640	39.08%	SHA256_Final
+4310	36.30%	HMAC_CTX_copy
+1181	9.95%	__GI___libc_free
+956	8.05%	CRYPTO_clear_free
+882	7.43%	OPENSSL_cleanse
+738	6.22%	__GI___libc_malloc
+547	4.61%	_int_free
+318	2.68%	SHA256_Update
+294	2.48%	tcache_get
+294	2.48%	tcache_get_n
+213	1.79%	ENGINE_finish
+132	1.11%	tcache_put
+131	1.10%	CRYPTO_free
+117	0.99%	arena_for_chunk
+112	0.94%	CRYPTO_malloc
+106	0.89%	EVP_DigestUpdate
+79	0.67%	heap_for_ptr
+77	0.65%	__memcpy_avx_unaligned_erms
+72	0.61%	EVP_MD_CTX_set_flags
+68	0.57%	checked_request2size
+65	0.55%	EVP_MD_CTX_clear_flags
+64	0.54%	EVP_PKEY_CTX_free
+51	0.43%	EVP_MD_CTX_test_flags
+51	0.43%	memcpy@plt
+28	0.24%	heap_max_size
+23	0.19%	EVP_MD_get_size
+17	0.14%	HMAC_Update
+10	0.08%	free@plt
+2	0.02%	labchat::platform::Sql::Connection::exec(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+2	0.02%	labchat::platform::Sql::Connection::query(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+2	0.02%	labchat::platform::Service::profile[abi:cxx11](labchat::platform::Sql::Connection&, unsigned long)
+2	0.02%	__strlen_avx2
+2	0.02%	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&) [clone .constprop.0]
+1	0.01%	SHA256
+1	0.01%	EVP_Q_digest
+1	0.01%	EVP_Digest
+1	0.01%	OPENSSL_init_crypto
+1	0.01%	labchat::platform::token_digest[abi:cxx11](std::basic_string_view<char, std::char_traits<char> >)
+1	0.01%	mysql_real_query
+1	0.01%	malloc_consolidate
+1	0.01%	_int_malloc
+1	0.01%	__strcmp_avx2
+1	0.01%	OSSL_PARAM_locate
+1	0.01%	std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::compare(char const*) const [clone .isra.0]
+1	0.01%	labchat::coro::UringExecutor::completion_loop()
+1	0.01%	io_uring_wait_cqes
+1	0.01%	nlohmann::json_abi_v3_11_3::basic_json<std::map, std::vector, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, bool, long, unsigned long, double, std::allocator, nlohmann::json_abi_v3_11_3::adl_serializer, std::vector<unsigned char, std::allocator<unsigned char> >, void>::json_value::destroy(nlohmann::json_abi_v3_11_3::detail::value_t)
+1	0.01%	std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release()
+1	0.01%	std::_Sp_counted_ptr_inplace<std::__future_base::_Task_state<labchat::storage::DatabaseThreadPool::submit<labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}>(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}&&)::{lambda()#2}, std::allocator<int>, void ()>, std::allocator<int>, (__gnu_cxx::_Lock_policy)2>::_M_dispose()
+1	0.01%	std::_Sp_counted_ptr_inplace<std::__future_base::_Task_state<labchat::storage::DatabaseThreadPool::submit<labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}>(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr<labchat::relay::Client> const&, labchat::protocol::ChatFrame const&)::{lambda()#1}&&)::{lambda()#1}, std::allocator<int>, void ()>, std::allocator<int>, (__gnu_cxx::_Lock_policy)2>::_M_dispose()

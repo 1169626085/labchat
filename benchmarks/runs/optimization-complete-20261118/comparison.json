@@ -1,0 +1,106 @@
+{
+  "before": "optimization-before-20261118",
+  "after": "optimization-complete-20261118",
+  "same_initial_messages": 30000,
+  "same_initial_deliveries": 50000,
+  "cases": [
+    {
+      "name": "history10-c32",
+      "before_qps": 2004.874085294729,
+      "after_qps": 7693.209307441744,
+      "qps_ratio": 3.837253104257066,
+      "before_p95_ms": 17.237,
+      "after_p95_ms": 4.602
+    },
+    {
+      "name": "history50-c32",
+      "before_qps": 487.516778530394,
+      "after_qps": 4313.944929421971,
+      "qps_ratio": 8.848813249928014,
+      "before_p95_ms": 70.009,
+      "after_p95_ms": 8.268
+    },
+    {
+      "name": "conversations-c32",
+      "before_qps": 867.7062414405005,
+      "after_qps": 6097.0094147333475,
+      "qps_ratio": 7.026582411821254,
+      "before_p95_ms": 42.672,
+      "after_p95_ms": 5.895
+    },
+    {
+      "name": "send-c32",
+      "before_qps": 460.77715166523234,
+      "after_qps": 2490.413188384119,
+      "qps_ratio": 5.404810501961423,
+      "before_p95_ms": 91.896,
+      "after_p95_ms": 15.022
+    },
+    {
+      "name": "http-c16",
+      "before_qps": 875.2651352806134,
+      "after_qps": 1997.7344480686395,
+      "qps_ratio": 2.282433479345842,
+      "before_p95_ms": 36.267,
+      "after_p95_ms": 20.541
+    },
+    {
+      "name": "http-c64",
+      "before_qps": 751.9652431729936,
+      "after_qps": 3466.4969561552552,
+      "qps_ratio": 4.609916465723894,
+      "before_p95_ms": 117.274,
+      "after_p95_ms": 49.17
+    },
+    {
+      "name": "http-c128",
+      "before_qps": 658.5864517883458,
+      "after_qps": 4284.006330412204,
+      "qps_ratio": 6.504850378836799,
+      "before_p95_ms": 231.284,
+      "after_p95_ms": 58.455
+    },
+    {
+      "name": "http-c256",
+      "before_qps": 839.4759386191586,
+      "after_qps": 4423.665492395961,
+      "qps_ratio": 5.269556027624071,
+      "before_p95_ms": 357.555,
+      "after_p95_ms": 86.82
+    },
+    {
+      "name": "group4-c32",
+      "before_qps": 414.04507057083595,
+      "after_qps": 2564.27767492232,
+      "qps_ratio": 6.193233194123045,
+      "before_p95_ms": 87.955,
+      "after_p95_ms": 15.141
+    },
+    {
+      "name": "group16-c32",
+      "before_qps": 271.2851716320972,
+      "after_qps": 1194.207182118013,
+      "qps_ratio": 4.402036332960853,
+      "before_p95_ms": 124.722,
+      "after_p95_ms": 33.378
+    },
+    {
+      "name": "send-idle1000-c32",
+      "before_qps": 438.9216782128729,
+      "after_qps": 2614.088191528152,
+      "qps_ratio": 5.955705359944295,
+      "before_p95_ms": 96.074,
+      "after_p95_ms": 14.49
+    },
+    {
+      "name": "http-c128-long",
+      "before_qps": null,
+      "after_qps": 4114.427207228542,
+      "qps_ratio": null,
+      "before_p95_ms": null,
+      "after_p95_ms": 54.742
+    }
+  ],
+  "successful_requests": 453698,
+  "messages": 157530
+}

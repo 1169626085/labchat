@@ -1,0 +1,10 @@
+306	1.032991807	0	0	0	COMMIT 
+2375	0.15336658	0.042246	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+306	0.117897357	0.014309	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) /* , ... */ 
+306	0.05903312	0.017667	1191	1191	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID IN (...) ORDER BY ID FOR UPDATE 
+306	0.043744333	0.007886	2375	2375	SELECT ID , `sender_id` , `client_id` , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ( `sender_id` , `client_id` ) IN ( (...) /* , ... */ ) 
+306	0.043210936	0.006794	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) /* , ... */ 
+599	0.03316834	0.008282	599	599	SELECT ? FROM `lc_friends` WHERE `low_id` = ? AND `high_id` = ? 
+306	0.032768527	0.008552	0	0	INSERT INTO `lc_conversation_state` ( `user_id` , `conversation` , `last_message_id` , `unread` ) VALUES (...) /* , ... */ ON DUPLICATE KEY UPDATE `last_message_id` = `GREATEST` ( `last_message_id` , VALUES ( `last_message_id` ) ) , `unread` = `unread` + VALUES ( `unread` ) 
+305	0.019117317	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+305	0.006010329	0	0	0	START TRANSACTION

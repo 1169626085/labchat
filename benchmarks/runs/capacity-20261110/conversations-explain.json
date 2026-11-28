@@ -1,0 +1,35 @@
+{
+  "query_block": {
+    "select_id": 1,
+    "nested_loop": [
+      {
+        "table": {
+          "table_name": "m",
+          "access_type": "range",
+          "possible_keys": ["PRIMARY", "history"],
+          "key": "history",
+          "key_length": "330",
+          "used_key_parts": ["conversation", "id"],
+          "rows": 26960,
+          "filtered": 27.31786346,
+          "attached_condition": "platform_capacity_test.m.conversation = 'g:1' and platform_capacity_test.m.`id` > 0",
+          "using_index": true
+        }
+      },
+      {
+        "table": {
+          "table_name": "d",
+          "access_type": "eq_ref",
+          "possible_keys": ["PRIMARY", "inbox"],
+          "key": "PRIMARY",
+          "key_length": "16",
+          "used_key_parts": ["message_id", "user_id"],
+          "ref": ["platform_capacity_test.m.id", "const"],
+          "rows": 1,
+          "filtered": 100,
+          "attached_condition": "platform_capacity_test.d.read_at is null"
+        }
+      }
+    ]
+  }
+}

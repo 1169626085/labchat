@@ -1,0 +1,5 @@
+idle	1096970	800.224225
+wait/io/file/sql/binlog	1984	1.74033256425
+wait/io/table/sql/handler	506634	1.654129380425
+wait/lock/table/sql/handler	296439	0.0834858955
+wait/io/file/innodb/innodb_data_file	4	0.003740693875

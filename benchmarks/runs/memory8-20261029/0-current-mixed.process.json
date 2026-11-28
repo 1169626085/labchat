@@ -1,0 +1,17 @@
+{
+  "samples": 92,
+  "average_cpu_cores": 0.407,
+  "peak_cpu_cores": 0.744,
+  "peak_rss_mib": 29.82,
+  "thread_state_samples": {
+    "S": 4448,
+    "R": 52
+  },
+  "wait_channel_samples": {
+    "futex_do_wait": 2921,
+    "do_wait_intr_irq": 724,
+    "io_cqring_wait": 721,
+    "hrtimer_nanosleep": 91,
+    "0": 43
+  }
+}

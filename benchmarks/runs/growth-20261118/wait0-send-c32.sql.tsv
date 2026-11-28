@@ -1,0 +1,12 @@
+1049	3.050670462	0	0	0	COMMIT 
+16747	1.89678671	0.455979	16750	16750	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+8386	0.50742671	0.09864	8386	8386	SELECT `delivered_at` IS NOT NULL , `read_at` IS NOT NULL FROM `lc_deliveries` WHERE `message_id` = ? LIMIT ? 
+4193	0.365511468	0.082277	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) 
+4193	0.271187362	0.071284	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+4193	0.252275803	0.06211	4193	4193	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ID = ? 
+4193	0.229905374	0.05449	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) 
+4193	0.214713158	0.053291	4193	4193	SELECT ID FROM `lc_accounts` WHERE ID = ? FOR UPDATE 
+4193	0.1988472	0.04472	4193	4193	SELECT ? FROM `lc_friends` WHERE `low_id` = ? AND `high_id` = ? 
+4193	0.102968073	0	0	0	SAVEPOINT `message_item` 
+1049	0.062368357	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+1049	0.035788097	0	0	0	START TRANSACTION

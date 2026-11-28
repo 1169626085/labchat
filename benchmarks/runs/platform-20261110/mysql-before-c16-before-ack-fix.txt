@@ -1,0 +1,11 @@
+Com_commit	1801
+Com_insert	6478
+Com_select	108425
+Com_update	8902
+Innodb_data_fsyncs	2252
+Innodb_log_writes	1918
+Questions	147171
+innodb_doublewrite	ON
+innodb_flush_log_at_trx_commit	1
+performance_schema	OFF
+sync_binlog	0

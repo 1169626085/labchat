@@ -1,0 +1,9 @@
+20994	49.096298241	0.593086	45200000	20996	SELECT COUNT ( * ) FROM `lc_deliveries` `d` JOIN `lc_messages` `m` ON `m` . `id` = `d` . `message_id` WHERE `d` . `user_id` = ? AND `d` . `read_at` IS NULL AND `m` . `conversation` = ? AND `m` . `id` > ? 
+20996	3.013450672	0.626013	13997	13997	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? AND ID > ? ORDER BY ID DESC LIMIT ? 
+21000	2.40231476	0.691067	21001	21001	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+7000	0.843757515	0.175735	56000	7000	SELECT IF ( `low_id` = ? , `high_id` , `low_id` ) FROM `lc_friends` WHERE `low_id` = ? OR `high_id` = ? 
+7002	0.74836818	0.152996	7002	7002	SELECT `delivered_at` IS NOT NULL , `read_at` IS NOT NULL FROM `lc_deliveries` WHERE `message_id` = ? LIMIT ? 
+7002	0.722789818	0.134758	14004	14004	SELECT `group_id` , `joined_after` FROM `lc_members` WHERE `user_id` = ? 
+7000	0.312652711	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+7002	0.280264475	0	0	0	ROLLBACK 
+7000	0.249161566	0	0	0	START TRANSACTION

@@ -1,0 +1,13 @@
+15297	1.473012632	0.363646	15323	15323	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+309	1.039984149	0	0	0	COMMIT 
+7696	0.428884527	0.084026	7696	7696	SELECT `delivered_at` IS NOT NULL , `read_at` IS NOT NULL FROM `lc_deliveries` WHERE `message_id` = ? LIMIT ? 
+3848	0.309515227	0.068507	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) 
+3848	0.220119644	0.056734	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+3848	0.210224864	0.051939	3848	3848	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ID = ? 
+3848	0.187168347	0.044587	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) 
+3848	0.167583739	0.040538	3848	3848	SELECT ID FROM `lc_accounts` WHERE ID = ? FOR UPDATE 
+3848	0.164340905	0.035899	3848	3848	SELECT ? FROM `lc_friends` WHERE `low_id` = ? AND `high_id` = ? 
+3848	0.078811808	0	0	0	SAVEPOINT `message_item` 
+309	0.015623156	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+309	0.005656538	0	0	0	START TRANSACTION 
+1	0.000067404	0	0	0	SET `time_zone` = ?

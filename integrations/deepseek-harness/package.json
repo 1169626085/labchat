@@ -1,0 +1,12 @@
+{
+  "name": "@labchat/deepseek-harness-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.mjs",
+  "engines": { "node": ">=24.9" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "0.0.1-rc.1",
+    "@deepseek-ai/dsh-llm": "^0.0.1-rc.1"
+  }
+}

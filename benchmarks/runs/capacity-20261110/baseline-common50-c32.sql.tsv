@@ -1,0 +1,1 @@
+5369	13.169715445	0.22233	0	0	INSERT INTO `messages` ( ID , `room_id` , `sender_id` , `recipient_id` , BODY ) VALUES (...)

@@ -1,0 +1,231 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-43jr3an9/platform-default.json",
+  "transport": "http",
+  "scenario": "mixed",
+  "concurrency": 64,
+  "seconds": 15,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 15.114583481,
+  "requests": 14365,
+  "successful_requests": 14365,
+  "failed_requests": 0,
+  "success_qps": 950.4066068415134,
+  "failure_rate": 0,
+  "latency": {
+    "count": 14365,
+    "p50_ms": 65.59,
+    "p95_ms": 88.457,
+    "p99_ms": 111.552,
+    "max_ms": 155.30176099999971,
+    "mean_ms": 67.10348426056386
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "friend_list": {
+      "count": 1301,
+      "p50_ms": 59.963,
+      "p95_ms": 78.267,
+      "p99_ms": 99.688,
+      "max_ms": 133.228474,
+      "mean_ms": 60.362881375864696
+    },
+    "user_search": {
+      "count": 1305,
+      "p50_ms": 59.227,
+      "p95_ms": 76.313,
+      "p99_ms": 94.69,
+      "max_ms": 121.641662,
+      "mean_ms": 59.4809007900384
+    },
+    "group_list": {
+      "count": 1308,
+      "p50_ms": 59.902,
+      "p95_ms": 77.049,
+      "p99_ms": 93.822,
+      "max_ms": 133.88009200000033,
+      "mean_ms": 59.9881096819572
+    },
+    "history_group": {
+      "count": 1299,
+      "p50_ms": 61.532,
+      "p95_ms": 80.203,
+      "p99_ms": 98.217,
+      "max_ms": 125.26503799999955,
+      "mean_ms": 61.765413541955326
+    },
+    "history_private": {
+      "count": 1301,
+      "p50_ms": 58.279,
+      "p95_ms": 78.511,
+      "p99_ms": 103.583,
+      "max_ms": 118.5407180000002,
+      "mean_ms": 60.597004315142186
+    },
+    "inbox": {
+      "count": 1312,
+      "p50_ms": 62.978,
+      "p95_ms": 80.311,
+      "p99_ms": 104.603,
+      "max_ms": 134.3785640000001,
+      "mean_ms": 63.232831820884236
+    },
+    "send_group": {
+      "count": 2618,
+      "p50_ms": 76.367,
+      "p95_ms": 95.787,
+      "p99_ms": 120.506,
+      "max_ms": 138.31779000000006,
+      "mean_ms": 75.74408168105431
+    },
+    "send_private": {
+      "count": 2613,
+      "p50_ms": 75.793,
+      "p95_ms": 96.48,
+      "p99_ms": 120.423,
+      "max_ms": 155.30176099999971,
+      "mean_ms": 76.53162903903555
+    },
+    "ack": {
+      "count": 1308,
+      "p50_ms": 67.31,
+      "p95_ms": 86.251,
+      "p99_ms": 111.842,
+      "max_ms": 147.09863499999983,
+      "mean_ms": 68.05490601223242
+    }
+  },
+  "errors": {},
+  "sent_messages": 5231,
+  "message_qps": 346.0895900026423,
+  "message_events": 10467,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.2391272643763831,
+  "client_eventloop_p99_ms": 10.969087,
+  "client_rss_mib": 130.76171875,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 1.4766,
+      "peak_rss_mib": 292.34765625
+    },
+    "redis": {
+      "cpu_cores": 0.0,
+      "peak_rss_mib": 13.4453125
+    },
+    "server": {
+      "cpu_cores": 0.9439,
+      "peak_rss_mib": 19.54296875
+    },
+    "gateway": {
+      "cpu_cores": 0.269,
+      "peak_rss_mib": 252.48828125
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "143561": 0.0,
+    "143562": 0.17,
+    "143563": 0.16,
+    "143564": 0.16,
+    "143565": 0.16,
+    "143566": 0.16,
+    "143567": 0.16,
+    "143568": 0.16,
+    "143569": 0.16,
+    "143570": 0.16,
+    "143571": 0.16,
+    "143572": 0.16,
+    "143573": 0.16,
+    "143574": 0.62,
+    "143575": 0.47,
+    "143576": 0.08,
+    "143577": 0.08,
+    "143578": 0.07,
+    "143579": 0.07,
+    "143580": 0.07,
+    "143581": 0.07,
+    "143582": 0.07,
+    "143583": 0.08,
+    "143584": 0.07,
+    "143585": 0.07,
+    "143586": 0.07,
+    "143587": 0.07,
+    "143588": 0.32,
+    "143589": 0.17,
+    "143598": 2.39,
+    "143599": 1.01,
+    "143600": 0.88,
+    "143601": 0.93,
+    "143602": 0.93,
+    "143603": 0.9,
+    "143604": 0.96,
+    "143605": 0.95,
+    "143606": 0.85
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 148,
+    "futex_do_wait": 4416,
+    "0": 245,
+    "io_cqring_wait": 276,
+    "do_wait_intr_irq": 283,
+    "poll_schedule_timeout.constprop.0": 256
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 89233088,
+    "Com_commit": 2221,
+    "Com_insert": 10462,
+    "Com_rollback": 7826,
+    "Com_select": 194076,
+    "Com_update": 14823,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 289,
+    "Innodb_row_lock_waits": 50,
+    "Questions": 254735,
+    "Threads_running": 0
+  },
+  "persisted_messages": 5231,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 15240,
+      "completed": 15240,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 32
+    }
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 29781,
+      "completed": 29781,
+      "failed": 0,
+      "rejected": 0,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 1,
+      "peakActive": 64
+    }
+  }
+}

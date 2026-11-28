@@ -1,0 +1,33 @@
+▶ avatars: actual upload, authorization, publication, replacement and cleanup
+  ✔ rejects unauthenticated, fake images, SVG and oversized input (30.583623ms)
+  ✔ stores a square image and publishes it in profiles with authenticated access (45.598558ms)
+  ✔ prevents taking another avatar, discarding it, or attaching it to a chat (12.699981ms)
+  ✔ expired-upload cleanup preserves the current avatar (21.826225ms)
+  ✔ replacement and removal delete retired files and restore the default (45.748091ms)
+✔ avatars: actual upload, authorization, publication, replacement and cleanup (689.075548ms)
+▶ concurrent writes and materialized unread state
+  ✔ duplicate sends and overlapping read acknowledgements count once (109.903935ms)
+  ✔ an invalid acknowledgement batch changes no delivery or counter (18.515977ms)
+  ✔ one malformed send does not roll back valid messages in its batch (23.909449ms)
+  ✔ pagination includes empty conversations and group rejoin resets the visible boundary (102.659227ms)
+  ✔ read acknowledgements racing with leave/rejoin preserve the new membership (189.079141ms)
+✔ concurrent writes and materialized unread state (968.196917ms)
+▶ platform: real MySQL + Redis + gateway end-to-end
+  ✔ shared username namespace and verified registration (117.902335ms)
+  ✔ shared email requires username login and six-character passwords work (679.454162ms)
+  ✔ friendship gate, dual approval and single-owner atomic claim (269.261168ms)
+  ✔ persistent IDs, idempotency, push/poll parity and explicit receipts (113.350995ms)
+  ✔ a retried friend request gets a new identity and stale approval cannot accept it (23.802525ms)
+  ✔ long-message pagination stays within the protocol frame and unread survives reconnect (307.848826ms)
+  ✔ group discovery, approval, history, references and files respect join boundary (144.575527ms)
+Integration account prefix: tmwm6huuq
+  ✔ new login revokes HTTP and live connection; owner operations retain plugin login (409.512378ms)
+✔ platform: real MySQL + Redis + gateway end-to-end (3099.761752ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4927.676706

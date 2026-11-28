@@ -1,0 +1,15 @@
+{
+  "samples": 85,
+  "average_cpu_cores": 0.191,
+  "peak_cpu_cores": 0.498,
+  "peak_rss_mib": 110.16,
+  "thread_state_samples": {
+    "S": 920,
+    "R": 15
+  },
+  "wait_channel_samples": {
+    "futex_do_wait": 765,
+    "do_epoll_wait": 155,
+    "0": 15
+  }
+}

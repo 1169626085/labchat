@@ -1,0 +1,6 @@
+{
+  "setup": true,
+  "transport": "legacy",
+  "accounts": 16,
+  "prefix": "capmwap9l3d"
+}

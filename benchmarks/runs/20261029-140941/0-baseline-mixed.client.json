@@ -1,0 +1,113 @@
+{
+  "completed": 1281,
+  "qps": 32.02,
+  "sent_chat": {
+    "chat_room": 358,
+    "chat_direct": 319
+  },
+  "unconfirmed_chat": 42,
+  "received_frames": 14645,
+  "errors": {
+    "room_invites": 1,
+    "room_invites:TimeoutError": 1,
+    "chat_backlog": 7,
+    "chat_backlog:TimeoutError": 7,
+    "room_list": 1,
+    "room_list:TimeoutError": 1
+  },
+  "operations": {
+    "chat_backlog": {
+      "completed": 0,
+      "errors": 7,
+      "qps": 0.0,
+      "p50_ms": 0.0,
+      "p95_ms": 0.0,
+      "p99_ms": 0.0
+    },
+    "chat_direct": {
+      "completed": 315,
+      "errors": 0,
+      "qps": 7.88,
+      "p50_ms": 170.49,
+      "p95_ms": 6065.16,
+      "p99_ms": 7366.16
+    },
+    "chat_room": {
+      "completed": 320,
+      "errors": 0,
+      "qps": 8.0,
+      "p50_ms": 6821.74,
+      "p95_ms": 7977.3,
+      "p99_ms": 9175.99
+    },
+    "friend_list": {
+      "completed": 126,
+      "errors": 0,
+      "qps": 3.15,
+      "p50_ms": 120.84,
+      "p95_ms": 866.35,
+      "p99_ms": 6352.53
+    },
+    "friend_requests": {
+      "completed": 68,
+      "errors": 0,
+      "qps": 1.7,
+      "p50_ms": 107.42,
+      "p95_ms": 1744.47,
+      "p99_ms": 7840.87
+    },
+    "heartbeat": {
+      "completed": 29,
+      "errors": 0,
+      "qps": 0.72,
+      "p50_ms": 39.61,
+      "p95_ms": 523.27,
+      "p99_ms": 6700.35
+    },
+    "history_direct": {
+      "completed": 71,
+      "errors": 0,
+      "qps": 1.77,
+      "p50_ms": 134.99,
+      "p95_ms": 526.82,
+      "p99_ms": 951.3
+    },
+    "history_room": {
+      "completed": 59,
+      "errors": 0,
+      "qps": 1.48,
+      "p50_ms": 100.02,
+      "p95_ms": 566.37,
+      "p99_ms": 6684.53
+    },
+    "room_invites": {
+      "completed": 65,
+      "errors": 1,
+      "qps": 1.62,
+      "p50_ms": 99.68,
+      "p95_ms": 397.46,
+      "p99_ms": 767.88
+    },
+    "room_list": {
+      "completed": 85,
+      "errors": 1,
+      "qps": 2.12,
+      "p50_ms": 86.51,
+      "p95_ms": 381.21,
+      "p99_ms": 6884.82
+    },
+    "user_search": {
+      "completed": 143,
+      "errors": 0,
+      "qps": 3.58,
+      "p50_ms": 115.81,
+      "p95_ms": 949.68,
+      "p99_ms": 6832.4
+    }
+  },
+  "clients": 32,
+  "duration": 40.0,
+  "profile": "mixed",
+  "prefix": "bm202610291409410_",
+  "dead_clients": 9
+}

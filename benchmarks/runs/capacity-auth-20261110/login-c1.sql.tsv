@@ -1,0 +1,2 @@
+134	0.02787958	0.009855	134	134	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+134	0.015095531	0.004822	134	134	SELECT ID , `password_hash` , `paused` FROM `lc_accounts` WHERE `username` = ? LIMIT ?

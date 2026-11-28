@@ -1,0 +1,4 @@
+idle	5706101	2068.781841
+wait/io/file/sql/binlog	1830	1.43991503135
+wait/io/table/sql/handler	188382	0.5347067761
+wait/lock/table/sql/handler	87817	0.023542152825

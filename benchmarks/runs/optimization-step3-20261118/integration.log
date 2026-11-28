@@ -1,0 +1,67 @@
+▶ avatars: actual upload, authorization, publication, replacement and cleanup
+  ✔ rejects unauthenticated, fake images, SVG and oversized input (24.356329ms)
+  ✔ stores a square image and publishes it in profiles with authenticated access (54.379755ms)
+  ✔ prevents taking another avatar, discarding it, or attaching it to a chat (16.264603ms)
+  ✖ expired-upload cleanup preserves the current avatar (7.490062ms)
+  ✔ replacement and removal delete retired files and restore the default (47.424302ms)
+✖ avatars: actual upload, authorization, publication, replacement and cleanup (786.790348ms)
+▶ concurrent writes and materialized unread state
+  ✔ duplicate sends and overlapping read acknowledgements count once (239.420827ms)
+  ✔ an invalid acknowledgement batch changes no delivery or counter (25.43912ms)
+  ✔ one malformed send does not roll back valid messages in its batch (68.720504ms)
+  ✔ pagination includes empty conversations and group rejoin resets the visible boundary (112.345109ms)
+✔ concurrent writes and materialized unread state (1008.40869ms)
+▶ platform: real MySQL + Redis + gateway end-to-end
+  ✔ shared username namespace and verified registration (126.360673ms)
+  ✔ shared email requires username login and six-character passwords work (730.423023ms)
+  ✔ friendship gate, dual approval and single-owner atomic claim (296.837639ms)
+  ✔ persistent IDs, idempotency, push/poll parity and explicit receipts (99.207044ms)
+  ✔ a retried friend request gets a new identity and stale approval cannot accept it (33.940735ms)
+  ✔ long-message pagination stays within the protocol frame and unread survives reconnect (401.717638ms)
+  ✔ group discovery, approval, history, references and files respect join boundary (142.621794ms)
+Integration account prefix: tmwm5l24l
+  ✔ new login revokes HTTP and live connection; owner operations retain plugin login (431.750614ms)
+✔ platform: real MySQL + Redis + gateway end-to-end (3434.406877ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 18
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5399.405537
+
+✖ failing tests:
+
+test at web/tests/avatar.test.mjs:122:13
+✖ expired-upload cleanup preserves the current avatar (7.490062ms)
+  Error: spawnSync mysql EIO
+      at Object.spawnSync (node:internal/child_process:1191:20)
+      at spawnSync (node:child_process:929:24)
+      at execFileSync (node:child_process:972:15)
+      at TestContext.<anonymous> (file:///home/qing/7.labchat/web/tests/avatar.test.mjs:137:7)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async TestContext.<anonymous> (file:///home/qing/7.labchat/web/tests/avatar.test.mjs:122:5)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    errno: -5,
+    code: 'EIO',
+    syscall: 'spawnSync mysql',
+    path: 'mysql',
+    spawnargs: [ '--no-defaults', '-h', '127.0.0.1', '-P', '13308', '-u', 'labbench', '-D', 'platform_capacity_test', '-e', "UPDATE lc_attachments SET created_at=CURRENT_TIMESTAMP-INTERVAL 2 DAY WHERE id IN ('16dd5f8855534153798dfd7996d86ac68d3cc46a78e33bc2','c5bc6815a51e924bf0bc9fcad21d288359a0fa2fffdd6060')" ],
+    error: Error: spawnSync mysql EIO
+        at Object.spawnSync (node:internal/child_process:1191:20)
+        at spawnSync (node:child_process:929:24)
+        at execFileSync (node:child_process:972:15)
+        at TestContext.<anonymous> (file:///home/qing/7.labchat/web/tests/avatar.test.mjs:137:7)
+        at async Test.run (node:internal/test_runner/test:1409:7)
+        at async TestContext.<anonymous> (file:///home/qing/7.labchat/web/tests/avatar.test.mjs:122:5)
+        at async Test.run (node:internal/test_runner/test:1409:7)
+        at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3),
+    status: null,
+    signal: null,
+    output: null,
+    pid: 0,
+    stdout: undefined,
+    stderr: undefined
+  }

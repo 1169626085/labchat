@@ -1,0 +1,28 @@
+2278	9.310841449	0	0	0	COMMIT 
+78202	9.063946437	1.80246	78212	78212	SELECT ID , `username` , COALESCE ( `email` , ? ) , `kind` , `nickname` , `bio` , COALESCE ( `owner_id` , ? ) , `paused` , COALESCE ( `avatar_id` , ? ) FROM `lc_accounts` WHERE ID = ? 
+21848	1.623879874	0.329684	21849	21849	SELECT `delivered_at` IS NOT NULL , `read_at` IS NOT NULL FROM `lc_deliveries` WHERE `message_id` = ? LIMIT ? 
+19531	1.303343022	0.296738	19531	19531	SELECT `joined_after` FROM `lc_members` WHERE `group_id` = ? AND `user_id` = ? 
+11248	1.252557729	0.266373	11248	0	UPDATE `lc_deliveries` SET `delivered_at` = COALESCE ( `delivered_at` , NOW (?) ) , `read_at` = COALESCE ( `read_at` , NOW (?) ) WHERE `message_id` = ? AND `user_id` = ? 
+11247	0.833418802	0.202497	11248	11248	SELECT `read_at` IS NOT NULL FROM `lc_deliveries` WHERE `message_id` = ? AND `user_id` = ? FOR UPDATE 
+11243	0.719256164	0.16312	11243	11243	SELECT `conversation` , `sender_id` FROM `lc_messages` WHERE ID = ? 
+5431	0.387925825	0.11088	0	0	INSERT INTO `lc_messages` ( `conversation` , `sender_id` , `client_id` , BODY ) VALUES (...) 
+10414	0.358656695	0	0	0	SET TRANSACTION ISOLATION LEVEL READ COMMITTED 
+5431	0.356075955	0.09164	0	0	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `sender_id` = ? AND `client_id` = ? 
+5431	0.337699309	0.08332	5431	5431	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE ID = ? 
+2709	0.328512151	0.073918	29805	2709	SELECT `g` . `id` , `g` . `name` , `g` . `owner_id` , `g` . `is_public` , `g` . `join_approval` , `g` . `invite_approval` , ( SELECT COUNT ( * ) FROM `lc_members` `m` WHERE `m` . `group_id` = `g` . `id` ) FROM `lc_groups` `g` WHERE `g` . `id` = ? 
+10417	0.283110068	0	0	0	START TRANSACTION 
+5431	0.27666243	0.066425	5431	5431	SELECT ID FROM `lc_accounts` WHERE ID = ? FOR UPDATE 
+1355	0.27369198	0.049287	22496	11248	SELECT `m` . `id` , `m` . `conversation` , `m` . `sender_id` , `m` . `body` , `DATE_FORMAT` ( `m` . `created_at` , ? ) FROM `lc_deliveries` `d` JOIN `lc_messages` `m` ON `m` . `id` = `d` . `message_id` WHERE `d` . `user_id` = ? AND `d` . `delivered_at` IS NULL AND `m` . `id` > ? ORDER BY `m` . `id` LIMIT ? 
+4560	0.269077512	0.063101	4068	4068	SELECT ? FROM `lc_friends` WHERE `low_id` = ? AND `high_id` = ? 
+8138	0.23507069	0	0	0	ROLLBACK 
+1357	0.213200615	0.037383	13570	13570	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? AND ID > ? ORDER BY ID DESC LIMIT ? 
+1359	0.199373508	0.03654	13590	13590	SELECT ID , `conversation` , `sender_id` , BODY , `DATE_FORMAT` ( `created_at` , ? ) FROM `lc_messages` WHERE `conversation` = ? ORDER BY ID DESC LIMIT ? 
+2717	0.159327504	0.024845	10868	10868	SELECT `user_id` FROM `lc_members` WHERE `group_id` = ? 
+2717	0.156766572	0.037728	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) /* , ... */ 
+1354	0.150835442	0.037924	21664	1846	SELECT ID FROM `lc_accounts` WHERE ( `username` = ? OR `LOCATE` ( ? , `nickname` ) > ? ) ORDER BY ID LIMIT ? OFFSET ? 
+1359	0.144998237	0.030178	10872	1359	SELECT IF ( `low_id` = ? , `high_id` , `low_id` ) FROM `lc_friends` WHERE `low_id` = ? OR `high_id` = ? 
+1354	0.143797585	0.027906	2710	2710	SELECT `group_id` , ROLE FROM `lc_members` WHERE `user_id` = ? ORDER BY `group_id` DESC 
+2717	0.133202489	0.029418	2717	2717	SELECT ROLE FROM `lc_members` WHERE `group_id` = ? AND `user_id` = ? 
+2717	0.131469989	0.032503	2717	2717	SELECT ID FROM `lc_groups` WHERE ID = ? FOR UPDATE 
+2714	0.129309596	0.034306	0	0	INSERT INTO `lc_deliveries` ( `message_id` , `user_id` ) VALUES (...) 
+5431	0.124078216	0	0	0	SAVEPOINT `message_item`

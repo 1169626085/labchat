@@ -1,0 +1,20 @@
+{
+  "samples": 60,
+  "average_cpu_cores": 1.252,
+  "peak_cpu_cores": 1.792,
+  "peak_rss_mib": 121.96,
+  "thread_state_samples": {
+    "S": 1109,
+    "R": 89,
+    "D": 6
+  },
+  "wait_channel_samples": {
+    "futex_do_wait": 564,
+    "poll_schedule_timeout.constprop.0": 430,
+    "0": 84,
+    "io_cqring_wait": 60,
+    "do_sigtimedwait.isra.0": 60,
+    "jbd2_log_wait_commit": 4,
+    "submit_bio_wait": 2
+  }
+}

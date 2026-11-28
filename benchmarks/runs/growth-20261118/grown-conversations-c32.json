@@ -1,0 +1,178 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-qw7qv8n5/platform-default.json",
+  "transport": "tcp",
+  "scenario": "conversations",
+  "concurrency": 32,
+  "seconds": 8,
+  "synchronize": true,
+  "accounts": 16,
+  "elapsed_seconds": 8.113646223,
+  "requests": 3386,
+  "successful_requests": 3386,
+  "failed_requests": 0,
+  "success_qps": 417.321621739139,
+  "failure_rate": 0,
+  "latency": {
+    "count": 3386,
+    "p50_ms": 76.178,
+    "p95_ms": 82.295,
+    "p99_ms": 86.421,
+    "max_ms": 121.30643799999962,
+    "mean_ms": 76.11587332959219
+  },
+  "failed_latency": {
+    "count": 0
+  },
+  "operations": {
+    "conversations": {
+      "count": 3386,
+      "p50_ms": 76.178,
+      "p95_ms": 82.295,
+      "p99_ms": 86.421,
+      "max_ms": 121.30643799999962,
+      "mean_ms": 76.11587332959219
+    }
+  },
+  "errors": {},
+  "sent_messages": 0,
+  "message_qps": 0,
+  "message_events": 0,
+  "pending_deliveries": 0,
+  "client_cpu_cores": 0.08521175079585425,
+  "client_eventloop_p99_ms": 11.001855,
+  "client_rss_mib": 72.6796875,
+  "processes": {
+    "mysql": {
+      "cpu_cores": 7.5987,
+      "peak_rss_mib": 249.984375
+    },
+    "redis": {
+      "cpu_cores": 0.0012,
+      "peak_rss_mib": 13.5703125
+    },
+    "server": {
+      "cpu_cores": 0.4815,
+      "peak_rss_mib": 31.9609375
+    },
+    "gateway": {
+      "cpu_cores": 0.0012,
+      "peak_rss_mib": 268.62890625
+    }
+  },
+  "server_thread_cpu_seconds": {
+    "1332266": 0.0,
+    "1332267": 0.03,
+    "1332268": 0.02,
+    "1332269": 0.03,
+    "1332270": 0.02,
+    "1332271": 0.03,
+    "1332272": 0.02,
+    "1332273": 0.02,
+    "1332274": 0.03,
+    "1332275": 0.03,
+    "1332276": 0.03,
+    "1332277": 0.03,
+    "1332278": 0.03,
+    "1332279": 0.1,
+    "1332280": 0.06,
+    "1332281": 0.02,
+    "1332282": 0.03,
+    "1332283": 0.02,
+    "1332284": 0.02,
+    "1332285": 0.03,
+    "1332286": 0.03,
+    "1332287": 0.03,
+    "1332288": 0.03,
+    "1332289": 0.02,
+    "1332290": 0.03,
+    "1332291": 0.02,
+    "1332292": 0.03,
+    "1332293": 0.1,
+    "1332294": 0.05,
+    "1332303": 0.0,
+    "1332304": 0.37,
+    "1332305": 0.37,
+    "1332306": 0.38,
+    "1332307": 0.36,
+    "1332308": 0.37,
+    "1332309": 0.35,
+    "1332310": 0.35,
+    "1332311": 0.37
+  },
+  "server_wait_channel_samples": {
+    "hrtimer_nanosleep": 79,
+    "futex_do_wait": 1975,
+    "io_cqring_wait": 151,
+    "do_wait_intr_irq": 152,
+    "0": 77,
+    "poll_schedule_timeout.constprop.0": 568
+  },
+  "mysql_status_delta": {
+    "Bytes_sent": 18884174,
+    "Com_commit": 0,
+    "Com_insert": 0,
+    "Com_rollback": 3386,
+    "Com_select": 44018,
+    "Com_update": 0,
+    "Innodb_log_waits": 0,
+    "Innodb_row_lock_time": 0,
+    "Innodb_row_lock_waits": 0,
+    "Questions": 54178,
+    "Threads_running": 0
+  },
+  "persisted_messages": 0,
+  "persistence_matches_delivered": true,
+  "gateway_health_before": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 35980,
+      "completed": 35980,
+      "failed": 0,
+      "rejected": 95141,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 256,
+      "peakActive": 96
+    }
+  },
+  "gateway_health_after": {
+    "ok": true,
+    "service": "labchat",
+    "version": 2,
+    "upstream": {
+      "connections": 4,
+      "connected": 4,
+      "in_flight": 0,
+      "queued": 0,
+      "active_limit": 96,
+      "queue_capacity": 256,
+      "accepted": 35980,
+      "completed": 35980,
+      "failed": 0,
+      "rejected": 95141,
+      "expired": 0,
+      "aborted": 0,
+      "peakQueued": 256,
+      "peakActive": 96
+    }
+  },
+  "gateway_sampled_peaks": {
+    "active": 0,
+    "queued": 0
+  },
+  "health_sampling_errors": [],
+  "batch_checkpoint": {
+    "batches": 5700,
+    "messages": 33860,
+    "max_batch": 8
+  },
+  "server_configuration_label": "default"
+}

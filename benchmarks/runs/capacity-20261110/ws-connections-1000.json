@@ -1,0 +1,13 @@
+{
+  "fixture": "/home/qing/7.labchat/build/labchat-capacity-zjqjo3ez/platform-default.json",
+  "transport": "http",
+  "scenario": "connections",
+  "connections": 1000,
+  "opened": 1000,
+  "total_websockets": 1016,
+  "distinct_identities": 16,
+  "registration_login_seconds": 9.620000000012397e-07,
+  "resources": {},
+  "seconds": 2.646293935,
+  "client_rss_delta_mib": 26.14453125
+}

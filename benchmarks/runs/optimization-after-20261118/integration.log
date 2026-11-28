@@ -1,0 +1,32 @@
+▶ avatars: actual upload, authorization, publication, replacement and cleanup
+  ✔ rejects unauthenticated, fake images, SVG and oversized input (22.829056ms)
+  ✔ stores a square image and publishes it in profiles with authenticated access (42.214687ms)
+  ✔ prevents taking another avatar, discarding it, or attaching it to a chat (15.25589ms)
+  ✔ expired-upload cleanup preserves the current avatar (20.760095ms)
+  ✔ replacement and removal delete retired files and restore the default (42.126759ms)
+✔ avatars: actual upload, authorization, publication, replacement and cleanup (677.382373ms)
+▶ concurrent writes and materialized unread state
+  ✔ duplicate sends and overlapping read acknowledgements count once (116.02935ms)
+  ✔ an invalid acknowledgement batch changes no delivery or counter (19.635307ms)
+  ✔ one malformed send does not roll back valid messages in its batch (25.62274ms)
+  ✔ pagination includes empty conversations and group rejoin resets the visible boundary (111.979106ms)
+✔ concurrent writes and materialized unread state (776.69903ms)
+▶ platform: real MySQL + Redis + gateway end-to-end
+  ✔ shared username namespace and verified registration (121.996029ms)
+  ✔ shared email requires username login and six-character passwords work (695.201697ms)
+  ✔ friendship gate, dual approval and single-owner atomic claim (270.174856ms)
+  ✔ persistent IDs, idempotency, push/poll parity and explicit receipts (121.071116ms)
+  ✔ a retried friend request gets a new identity and stale approval cannot accept it (26.410174ms)
+  ✔ long-message pagination stays within the protocol frame and unread survives reconnect (314.387292ms)
+  ✔ group discovery, approval, history, references and files respect join boundary (137.045295ms)
+Integration account prefix: tmwm65xk3
+  ✔ new login revokes HTTP and live connection; owner operations retain plugin login (386.817108ms)
+✔ platform: real MySQL + Redis + gateway end-to-end (3070.55671ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4693.047574

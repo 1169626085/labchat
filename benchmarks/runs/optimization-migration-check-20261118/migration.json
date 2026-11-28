@@ -1,0 +1,6 @@
+{
+  "source_messages": "30000",
+  "message_signature_preserved": true,
+  "summaries_match_historical_source": true,
+  "restart_is_idempotent": true
+}

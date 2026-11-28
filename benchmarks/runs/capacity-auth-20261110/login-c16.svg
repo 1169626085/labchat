@@ -1,0 +1,496 @@
+<?xml version="1.0" standalone="no"?>
+<svg version="1.1" width="1600" height="556" viewBox="0 0 1600 556" xmlns="http://www.w3.org/2000/svg">
+<title>LabChat CPU Flame Graph</title>
+<rect width="100%%" height="100%%" fill="#f8f8f8"/>
+<text x="12" y="24" font-size="18" font-family="Verdana">LabChat CPU Flame Graph</text>
+<g><title>clone3 (97.22%, 11542 samples)</title>
+<rect x="0.000" y="510" width="1555.526" height="17" fill="hsl(249,74%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="523" font-size="11" font-family="Verdana" fill="#111">clone3</text>
+</g>
+<g><title>start_thread (97.22%, 11542 samples)</title>
+<rect x="0.000" y="492" width="1555.526" height="17" fill="hsl(176,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="505" font-size="11" font-family="Verdana" fill="#111">start_thread</text>
+</g>
+<g><title>[unknown] (97.22%, 11542 samples)</title>
+<rect x="0.000" y="474" width="1555.526" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="487" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>labchat::storage::DatabaseThreadPool::worker_loop() (97.21%, 11541 samples)</title>
+<rect x="0.000" y="456" width="1555.391" height="17" fill="hsl(196,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="469" font-size="11" font-family="Verdana" fill="#111">labchat::storage::DatabaseThreadPool::worker_loop()</text>
+</g>
+<g><title>std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#2}, std::allocator&lt;int&gt;, void ()&gt;::_M_run() (97.20%, 11540 samples)</title>
+<rect x="0.000" y="438" width="1555.256" height="17" fill="hsl(297,72%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="451" font-size="11" font-family="Verdana" fill="#111">std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambd...</text>
+</g>
+<g><title>__pthread_once_slow (97.20%, 11540 samples)</title>
+<rect x="0.000" y="420" width="1555.256" height="17" fill="hsl(149,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="433" font-size="11" font-family="Verdana" fill="#111">__pthread_once_slow</text>
+</g>
+<g><title>std::__future_base::_State_baseV2::_M_do_set(std::function&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; ()&gt;*, bool*) (97.20%, 11540 samples)</title>
+<rect x="0.000" y="402" width="1555.256" height="17" fill="hsl(150,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="415" font-size="11" font-family="Verdana" fill="#111">std::__future_base::_State_baseV2::_M_do_set(std::function&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; ()&gt;*, bool*)</text>
+</g>
+<g><title>std::_Function_handler&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; (), std::__future_base::_Task_setter&lt;std::unique_ptr&lt;std::__future_base::_Result&lt;void&gt;, std::__future_base::_Result_base::_Deleter&gt;, std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#2}, std::allocator&lt;int&gt;, void ()&gt;::_M_run()::{lambda()#1}, void&gt; &gt;::_M_invoke(std::_Any_data const&amp;) (97.20%, 11540 samples)</title>
+<rect x="0.000" y="384" width="1555.256" height="17" fill="hsl(304,69%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="397" font-size="11" font-family="Verdana" fill="#111">std::_Function_handler&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; (), std::__future_base::_Task_setter&lt;std::unique_ptr&lt;std::__future_base::_Result&lt;void&gt;, std::__future_ba...</text>
+</g>
+<g><title>std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#1}, std::allocator&lt;int&gt;, void ()&gt;::_M_run() (97.20%, 11540 samples)</title>
+<rect x="0.000" y="366" width="1555.256" height="17" fill="hsl(237,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="379" font-size="11" font-family="Verdana" fill="#111">std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambd...</text>
+</g>
+<g><title>__pthread_once_slow (97.20%, 11540 samples)</title>
+<rect x="0.000" y="348" width="1555.256" height="17" fill="hsl(149,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="361" font-size="11" font-family="Verdana" fill="#111">__pthread_once_slow</text>
+</g>
+<g><title>std::__future_base::_State_baseV2::_M_do_set(std::function&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; ()&gt;*, bool*) (97.20%, 11539 samples)</title>
+<rect x="0.000" y="330" width="1555.121" height="17" fill="hsl(150,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="343" font-size="11" font-family="Verdana" fill="#111">std::__future_base::_State_baseV2::_M_do_set(std::function&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; ()&gt;*, bool*)</text>
+</g>
+<g><title>std::_Function_handler&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; (), std::__future_base::_Task_setter&lt;std::unique_ptr&lt;std::__future_base::_Result&lt;void&gt;, std::__future_base::_Result_base::_Deleter&gt;, std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#1}, std::allocator&lt;int&gt;, void ()&gt;::_M_run()::{lambda()#1}, void&gt; &gt;::_M_invoke(std::_Any_data const&amp;) (97.20%, 11539 samples)</title>
+<rect x="0.000" y="312" width="1555.121" height="17" fill="hsl(329,64%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="325" font-size="11" font-family="Verdana" fill="#111">std::_Function_handler&lt;std::unique_ptr&lt;std::__future_base::_Result_base, std::__future_base::_Result_base::_Deleter&gt; (), std::__future_base::_Task_setter&lt;std::unique_ptr&lt;std::__future_base::_Result&lt;void&gt;, std::__future_ba...</text>
+</g>
+<g><title>labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}::operator()() const (97.20%, 11539 samples)</title>
+<rect x="0.000" y="294" width="1555.121" height="17" fill="hsl(210,60%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="307" font-size="11" font-family="Verdana" fill="#111">labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}::operator()() const</text>
+</g>
+<g><title>labchat::platform::Service::request(nlohmann::json_abi_v3_11_3::basic_json&lt;std::map, std::vector, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool, long, unsigned long, double, std::allocator, nlohmann::json_abi_v3_11_3::adl_serializer, std::vector&lt;unsigned char, std::allocator&lt;unsigned char&gt; &gt;, void&gt; const&amp;) (97.18%, 11537 samples)</title>
+<rect x="0.000" y="276" width="1554.852" height="17" fill="hsl(299,59%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="289" font-size="11" font-family="Verdana" fill="#111">labchat::platform::Service::request(nlohmann::json_abi_v3_11_3::basic_json&lt;std::map, std::vector, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool, long, unsigned long, double, std::al...</text>
+</g>
+<g><title>labchat::platform::Service::auth(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, nlohmann::json_abi_v3_11_3::basic_json&lt;std::map, std::vector, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool, long, unsigned long, double, std::allocator, nlohmann::json_abi_v3_11_3::adl_serializer, std::vector&lt;unsigned char, std::allocator&lt;unsigned char&gt; &gt;, void&gt; const&amp;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) (97.18%, 11537 samples)</title>
+<rect x="0.000" y="258" width="1554.852" height="17" fill="hsl(351,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="271" font-size="11" font-family="Verdana" fill="#111">labchat::platform::Service::auth(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;, nlohmann::json_abi_v3_11_3::basic_json&lt;std::map, std::vector, std::__cxx11::basic_string&lt;char, std::...</text>
+</g>
+<g><title>labchat::platform::verify_secret(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) (97.14%, 11532 samples)</title>
+<rect x="0.000" y="240" width="1554.178" height="17" fill="hsl(342,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="253" font-size="11" font-family="Verdana" fill="#111">labchat::platform::verify_secret(std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;)</text>
+</g>
+<g><title>PKCS5_PBKDF2_HMAC (97.13%, 11531 samples)</title>
+<rect x="0.000" y="222" width="1554.043" height="17" fill="hsl(293,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="235" font-size="11" font-family="Verdana" fill="#111">PKCS5_PBKDF2_HMAC</text>
+</g>
+<g><title>[unknown] (97.13%, 11531 samples)</title>
+<rect x="0.000" y="204" width="1554.043" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="217" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>[unknown] (97.13%, 11531 samples)</title>
+<rect x="0.000" y="186" width="1554.043" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="199" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>HMAC_Final (55.37%, 6573 samples)</title>
+<rect x="0.000" y="168" width="885.849" height="17" fill="hsl(152,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="181" font-size="11" font-family="Verdana" fill="#111">HMAC_Final</text>
+</g>
+<g><title>EVP_DigestFinal_ex (42.92%, 5096 samples)</title>
+<rect x="0.000" y="150" width="686.792" height="17" fill="hsl(330,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="163" font-size="11" font-family="Verdana" fill="#111">EVP_DigestFinal_ex</text>
+</g>
+<g><title>[unknown] (40.63%, 4824 samples)</title>
+<rect x="0.000" y="132" width="650.135" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="145" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>SHA256_Final (39.07%, 4638 samples)</title>
+<rect x="0.000" y="114" width="625.067" height="17" fill="hsl(169,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="127" font-size="11" font-family="Verdana" fill="#111">SHA256_Final</text>
+</g>
+<g><title>[unknown] (32.79%, 3893 samples)</title>
+<rect x="0.000" y="96" width="524.663" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="3.000" y="109" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>OPENSSL_cleanse (1.61%, 191 samples)</title>
+<rect x="524.663" y="96" width="25.741" height="17" fill="hsl(64,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="527.663" y="109" font-size="11" font-family="Verdana" fill="#111">OP...</text>
+</g>
+<g><title>[unknown] (0.24%, 28 samples)</title>
+<rect x="625.067" y="114" width="3.774" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_get_size (0.19%, 23 samples)</title>
+<rect x="650.135" y="132" width="3.100" height="17" fill="hsl(190,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_copy_ex (9.63%, 1143 samples)</title>
+<rect x="686.792" y="150" width="154.043" height="17" fill="hsl(222,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="689.792" y="163" font-size="11" font-family="Verdana" fill="#111">EVP_MD_CTX_copy_ex</text>
+</g>
+<g><title>[unknown] (7.75%, 920 samples)</title>
+<rect x="686.792" y="132" width="123.989" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="689.792" y="145" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>__GI___libc_free (2.03%, 241 samples)</title>
+<rect x="686.792" y="114" width="32.480" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="689.792" y="127" font-size="11" font-family="Verdana" fill="#111">__G...</text>
+</g>
+<g><title>_int_free (0.88%, 105 samples)</title>
+<rect x="686.792" y="96" width="14.151" height="17" fill="hsl(36,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_put (0.26%, 31 samples)</title>
+<rect x="686.792" y="78" width="4.178" height="17" fill="hsl(231,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>arena_for_chunk (0.23%, 27 samples)</title>
+<rect x="700.943" y="96" width="3.639" height="17" fill="hsl(334,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>arena_for_chunk (0.19%, 22 samples)</title>
+<rect x="700.943" y="78" width="2.965" height="17" fill="hsl(334,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>heap_for_ptr (0.19%, 22 samples)</title>
+<rect x="700.943" y="60" width="2.965" height="17" fill="hsl(90,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>heap_max_size (0.08%, 10 samples)</title>
+<rect x="700.943" y="42" width="1.348" height="17" fill="hsl(60,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>CRYPTO_clear_free (1.84%, 219 samples)</title>
+<rect x="719.272" y="114" width="29.515" height="17" fill="hsl(242,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="722.272" y="127" font-size="11" font-family="Verdana" fill="#111">CRY...</text>
+</g>
+<g><title>OPENSSL_cleanse (1.31%, 156 samples)</title>
+<rect x="719.272" y="96" width="21.024" height="17" fill="hsl(64,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_malloc (0.91%, 108 samples)</title>
+<rect x="748.787" y="114" width="14.555" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get (0.27%, 32 samples)</title>
+<rect x="748.787" y="96" width="4.313" height="17" fill="hsl(350,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>tcache_get_n (0.27%, 32 samples)</title>
+<rect x="748.787" y="78" width="4.313" height="17" fill="hsl(35,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>checked_request2size (0.13%, 15 samples)</title>
+<rect x="753.100" y="96" width="2.022" height="17" fill="hsl(186,71%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.43%, 51 samples)</title>
+<rect x="763.342" y="114" width="6.873" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>ENGINE_finish (0.31%, 37 samples)</title>
+<rect x="770.216" y="114" width="4.987" height="17" fill="hsl(262,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>CRYPTO_free (0.23%, 27 samples)</title>
+<rect x="775.202" y="114" width="3.639" height="17" fill="hsl(335,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>CRYPTO_malloc (0.22%, 26 samples)</title>
+<rect x="778.841" y="114" width="3.504" height="17" fill="hsl(324,64%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_set_flags (0.13%, 15 samples)</title>
+<rect x="782.345" y="114" width="2.022" height="17" fill="hsl(339,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>free@plt (0.03%, 3 samples)</title>
+<rect x="784.367" y="114" width="0.404" height="17" fill="hsl(53,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_PKEY_CTX_free (0.14%, 17 samples)</title>
+<rect x="810.782" y="132" width="2.291" height="17" fill="hsl(72,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_clear_flags (0.12%, 14 samples)</title>
+<rect x="813.073" y="132" width="1.887" height="17" fill="hsl(192,72%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_test_flags (0.10%, 12 samples)</title>
+<rect x="814.960" y="132" width="1.617" height="17" fill="hsl(352,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>SHA256_Update (1.11%, 132 samples)</title>
+<rect x="840.836" y="150" width="17.790" height="17" fill="hsl(321,71%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>memcpy@plt (0.27%, 32 samples)</title>
+<rect x="840.836" y="132" width="4.313" height="17" fill="hsl(126,71%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__memcpy_avx_unaligned_erms (0.21%, 25 samples)</title>
+<rect x="845.148" y="132" width="3.369" height="17" fill="hsl(307,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_DigestUpdate (0.56%, 66 samples)</title>
+<rect x="858.625" y="150" width="8.895" height="17" fill="hsl(138,63%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>HMAC_CTX_copy (35.77%, 4247 samples)</title>
+<rect x="885.849" y="168" width="572.372" height="17" fill="hsl(156,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="888.849" y="181" font-size="11" font-family="Verdana" fill="#111">HMAC_CTX_copy</text>
+</g>
+<g><title>EVP_MD_CTX_copy_ex (34.71%, 4121 samples)</title>
+<rect x="885.849" y="150" width="555.391" height="17" fill="hsl(222,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="888.849" y="163" font-size="11" font-family="Verdana" fill="#111">EVP_MD_CTX_copy_ex</text>
+</g>
+<g><title>[unknown] (28.52%, 3386 samples)</title>
+<rect x="885.849" y="132" width="456.334" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="888.849" y="145" font-size="11" font-family="Verdana" fill="#111">[unknown]</text>
+</g>
+<g><title>__GI___libc_free (7.69%, 913 samples)</title>
+<rect x="885.849" y="114" width="123.046" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="888.849" y="127" font-size="11" font-family="Verdana" fill="#111">__GI___libc_free</text>
+</g>
+<g><title>_int_free (3.55%, 422 samples)</title>
+<rect x="885.849" y="96" width="56.873" height="17" fill="hsl(36,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="888.849" y="109" font-size="11" font-family="Verdana" fill="#111">_int_fr...</text>
+</g>
+<g><title>tcache_put (0.85%, 101 samples)</title>
+<rect x="885.849" y="78" width="13.612" height="17" fill="hsl(231,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>arena_for_chunk (0.76%, 90 samples)</title>
+<rect x="942.722" y="96" width="12.129" height="17" fill="hsl(334,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>arena_for_chunk (0.64%, 76 samples)</title>
+<rect x="942.722" y="78" width="10.243" height="17" fill="hsl(334,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>heap_for_ptr (0.48%, 57 samples)</title>
+<rect x="942.722" y="60" width="7.682" height="17" fill="hsl(90,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>heap_max_size (0.15%, 18 samples)</title>
+<rect x="942.722" y="42" width="2.426" height="17" fill="hsl(60,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>CRYPTO_clear_free (6.21%, 737 samples)</title>
+<rect x="1008.895" y="114" width="99.326" height="17" fill="hsl(242,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1011.895" y="127" font-size="11" font-family="Verdana" fill="#111">CRYPTO_clear_...</text>
+</g>
+<g><title>OPENSSL_cleanse (4.51%, 535 samples)</title>
+<rect x="1008.895" y="96" width="72.102" height="17" fill="hsl(64,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1011.895" y="109" font-size="11" font-family="Verdana" fill="#111">OPENSSL_c...</text>
+</g>
+<g><title>__GI___libc_malloc (5.15%, 611 samples)</title>
+<rect x="1108.221" y="114" width="82.345" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1111.221" y="127" font-size="11" font-family="Verdana" fill="#111">__GI___lib...</text>
+</g>
+<g><title>tcache_get (2.21%, 262 samples)</title>
+<rect x="1108.221" y="96" width="35.310" height="17" fill="hsl(350,60%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1111.221" y="109" font-size="11" font-family="Verdana" fill="#111">tcac...</text>
+</g>
+<g><title>tcache_get_n (2.21%, 262 samples)</title>
+<rect x="1108.221" y="78" width="35.310" height="17" fill="hsl(35,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1111.221" y="91" font-size="11" font-family="Verdana" fill="#111">tcac...</text>
+</g>
+<g><title>checked_request2size (0.45%, 53 samples)</title>
+<rect x="1143.531" y="96" width="7.143" height="17" fill="hsl(186,71%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (1.82%, 216 samples)</title>
+<rect x="1190.566" y="114" width="29.111" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+<text x="1193.566" y="127" font-size="11" font-family="Verdana" fill="#111">[un...</text>
+</g>
+<g><title>ENGINE_finish (1.15%, 137 samples)</title>
+<rect x="1219.677" y="114" width="18.464" height="17" fill="hsl(262,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>CRYPTO_free (0.88%, 104 samples)</title>
+<rect x="1238.140" y="114" width="14.016" height="17" fill="hsl(335,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>CRYPTO_malloc (0.72%, 86 samples)</title>
+<rect x="1252.156" y="114" width="11.590" height="17" fill="hsl(324,64%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_set_flags (0.48%, 57 samples)</title>
+<rect x="1263.747" y="114" width="7.682" height="17" fill="hsl(339,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>free@plt (0.06%, 7 samples)</title>
+<rect x="1271.429" y="114" width="0.943" height="17" fill="hsl(53,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_clear_flags (0.43%, 51 samples)</title>
+<rect x="1342.183" y="132" width="6.873" height="17" fill="hsl(192,72%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_PKEY_CTX_free (0.40%, 47 samples)</title>
+<rect x="1349.057" y="132" width="6.334" height="17" fill="hsl(72,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_test_flags (0.33%, 39 samples)</title>
+<rect x="1355.391" y="132" width="5.256" height="17" fill="hsl(352,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.37%, 44 samples)</title>
+<rect x="1441.240" y="150" width="5.930" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>SHA256_Update (1.28%, 152 samples)</title>
+<rect x="1458.221" y="168" width="20.485" height="17" fill="hsl(321,71%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__memcpy_avx_unaligned_erms (0.43%, 51 samples)</title>
+<rect x="1458.221" y="150" width="6.873" height="17" fill="hsl(307,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>memcpy@plt (0.16%, 19 samples)</title>
+<rect x="1465.094" y="150" width="2.561" height="17" fill="hsl(126,71%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_DigestUpdate (0.34%, 40 samples)</title>
+<rect x="1478.706" y="168" width="5.391" height="17" fill="hsl(138,63%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>HMAC_Update (0.14%, 17 samples)</title>
+<rect x="1484.097" y="168" width="2.291" height="17" fill="hsl(62,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1486.388" y="168" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1486.388" y="150" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1486.388" y="132" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>OSSL_PARAM_locate (0.01%, 1 samples)</title>
+<rect x="1486.388" y="114" width="0.200" height="17" fill="hsl(37,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__strcmp_avx2 (0.01%, 1 samples)</title>
+<rect x="1486.388" y="96" width="0.200" height="17" fill="hsl(110,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::platform::Service::profile[abi:cxx11](labchat::platform::Sql::Connection&amp;, unsigned long) (0.02%, 2 samples)</title>
+<rect x="1554.178" y="240" width="0.270" height="17" fill="hsl(312,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::platform::Sql::Connection::query(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) (0.01%, 1 samples)</title>
+<rect x="1554.178" y="222" width="0.200" height="17" fill="hsl(220,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::platform::Sql::Connection::exec(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) (0.01%, 1 samples)</title>
+<rect x="1554.178" y="204" width="0.200" height="17" fill="hsl(81,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>mysql_real_query (0.01%, 1 samples)</title>
+<rect x="1554.178" y="186" width="0.200" height="17" fill="hsl(84,74%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.178" y="168" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.178" y="150" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.178" y="132" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.178" y="114" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::basic_string&lt;std::allocator&lt;char&gt; &gt;(char const*, std::allocator&lt;char&gt; const&amp;) [clone .constprop.0] (0.01%, 1 samples)</title>
+<rect x="1554.313" y="222" width="0.200" height="17" fill="hsl(124,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__memcpy_avx_unaligned_erms (0.01%, 1 samples)</title>
+<rect x="1554.313" y="204" width="0.200" height="17" fill="hsl(307,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::platform::Sql::Connection::query(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) (0.01%, 1 samples)</title>
+<rect x="1554.447" y="240" width="0.200" height="17" fill="hsl(220,55%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::platform::Sql::Connection::exec(std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt; const&amp;) (0.01%, 1 samples)</title>
+<rect x="1554.447" y="222" width="0.200" height="17" fill="hsl(81,61%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.447" y="204" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.447" y="186" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.447" y="168" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_malloc (0.01%, 1 samples)</title>
+<rect x="1554.447" y="150" width="0.200" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>_int_malloc (0.01%, 1 samples)</title>
+<rect x="1554.447" y="132" width="0.200" height="17" fill="hsl(267,57%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>malloc_consolidate (0.01%, 1 samples)</title>
+<rect x="1554.447" y="114" width="0.200" height="17" fill="hsl(347,72%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::platform::token_digest[abi:cxx11](std::basic_string_view&lt;char, std::char_traits&lt;char&gt; &gt;) (0.01%, 1 samples)</title>
+<rect x="1554.582" y="240" width="0.200" height="17" fill="hsl(273,63%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>SHA256 (0.01%, 1 samples)</title>
+<rect x="1554.582" y="222" width="0.200" height="17" fill="hsl(231,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_Q_digest (0.01%, 1 samples)</title>
+<rect x="1554.582" y="204" width="0.200" height="17" fill="hsl(290,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_Digest (0.01%, 1 samples)</title>
+<rect x="1554.582" y="186" width="0.200" height="17" fill="hsl(220,70%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.582" y="168" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1554.582" y="150" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>OPENSSL_init_crypto (0.01%, 1 samples)</title>
+<rect x="1554.582" y="132" width="0.200" height="17" fill="hsl(183,58%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::basic_string&lt;std::allocator&lt;char&gt; &gt;(char const*, std::allocator&lt;char&gt; const&amp;) [clone .constprop.0] (0.01%, 1 samples)</title>
+<rect x="1554.717" y="240" width="0.200" height="17" fill="hsl(124,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__strlen_avx2 (0.01%, 1 samples)</title>
+<rect x="1554.717" y="222" width="0.200" height="17" fill="hsl(92,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;::compare(char const*) const [clone .isra.0] (0.01%, 1 samples)</title>
+<rect x="1554.852" y="276" width="0.200" height="17" fill="hsl(342,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__strlen_avx2 (0.01%, 1 samples)</title>
+<rect x="1554.852" y="258" width="0.200" height="17" fill="hsl(92,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_ptr_inplace&lt;std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#2}, std::allocator&lt;int&gt;, void ()&gt;, std::allocator&lt;int&gt;, (__gnu_cxx::_Lock_policy)2&gt;::_M_dispose() (0.01%, 1 samples)</title>
+<rect x="1555.256" y="438" width="0.200" height="17" fill="hsl(103,68%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_base&lt;(__gnu_cxx::_Lock_policy)2&gt;::_M_release() (0.01%, 1 samples)</title>
+<rect x="1555.256" y="420" width="0.200" height="17" fill="hsl(211,66%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>std::_Sp_counted_ptr_inplace&lt;std::__future_base::_Task_state&lt;labchat::storage::DatabaseThreadPool::submit&lt;labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&gt;(labchat::relay::(anonymous namespace)::handle_frame(std::shared_ptr&lt;labchat::relay::Client&gt; const&amp;, labchat::protocol::ChatFrame const&amp;)::{lambda()#1}&amp;&amp;)::{lambda()#1}, std::allocator&lt;int&gt;, void ()&gt;, std::allocator&lt;int&gt;, (__gnu_cxx::_Lock_policy)2&gt;::_M_dispose() (0.01%, 1 samples)</title>
+<rect x="1555.256" y="402" width="0.200" height="17" fill="hsl(349,64%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>nlohmann::json_abi_v3_11_3::basic_json&lt;std::map, std::vector, std::__cxx11::basic_string&lt;char, std::char_traits&lt;char&gt;, std::allocator&lt;char&gt; &gt;, bool, long, unsigned long, double, std::allocator, nlohmann::json_abi_v3_11_3::adl_serializer, std::vector&lt;unsigned char, std::allocator&lt;unsigned char&gt; &gt;, void&gt;::json_value::destroy(nlohmann::json_abi_v3_11_3::detail::value_t) (0.01%, 1 samples)</title>
+<rect x="1555.256" y="384" width="0.200" height="17" fill="hsl(341,56%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_free (0.01%, 1 samples)</title>
+<rect x="1555.256" y="366" width="0.200" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>_int_free (0.01%, 1 samples)</title>
+<rect x="1555.256" y="348" width="0.200" height="17" fill="hsl(36,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>labchat::coro::UringExecutor::completion_loop() (0.01%, 1 samples)</title>
+<rect x="1555.391" y="456" width="0.200" height="17" fill="hsl(102,57%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>io_uring_wait_cqes (0.01%, 1 samples)</title>
+<rect x="1555.391" y="438" width="0.200" height="17" fill="hsl(99,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.01%, 1 samples)</title>
+<rect x="1555.391" y="420" width="0.200" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (1.11%, 132 samples)</title>
+<rect x="1555.526" y="510" width="17.790" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.43%, 51 samples)</title>
+<rect x="1555.526" y="492" width="6.873" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>ENGINE_finish (0.33%, 39 samples)</title>
+<rect x="1562.399" y="492" width="5.256" height="17" fill="hsl(262,62%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_malloc (0.15%, 18 samples)</title>
+<rect x="1567.655" y="492" width="2.426" height="17" fill="hsl(250,65%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>SHA256_Update (0.12%, 14 samples)</title>
+<rect x="1570.081" y="492" width="1.887" height="17" fill="hsl(321,71%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_free (0.06%, 7 samples)</title>
+<rect x="1571.968" y="492" width="0.943" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>SHA256_Final (0.02%, 2 samples)</title>
+<rect x="1572.911" y="492" width="0.270" height="17" fill="hsl(169,59%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>HMAC_Final (0.01%, 1 samples)</title>
+<rect x="1573.181" y="492" width="0.200" height="17" fill="hsl(152,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>HMAC_CTX_copy (0.53%, 63 samples)</title>
+<rect x="1573.315" y="510" width="8.491" height="17" fill="hsl(156,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_copy_ex (0.40%, 47 samples)</title>
+<rect x="1573.315" y="492" width="6.334" height="17" fill="hsl(222,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.13%, 16 samples)</title>
+<rect x="1579.650" y="492" width="2.156" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>HMAC_Final (0.52%, 62 samples)</title>
+<rect x="1581.806" y="510" width="8.356" height="17" fill="hsl(152,67%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_DigestFinal_ex (0.18%, 21 samples)</title>
+<rect x="1581.806" y="492" width="2.830" height="17" fill="hsl(330,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_copy_ex (0.18%, 21 samples)</title>
+<rect x="1584.636" y="492" width="2.830" height="17" fill="hsl(222,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>SHA256_Update (0.17%, 20 samples)</title>
+<rect x="1587.466" y="492" width="2.695" height="17" fill="hsl(321,71%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_MD_CTX_copy_ex (0.39%, 46 samples)</title>
+<rect x="1590.162" y="510" width="6.199" height="17" fill="hsl(222,62%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.39%, 46 samples)</title>
+<rect x="1590.162" y="492" width="6.199" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>__GI___libc_free (0.16%, 19 samples)</title>
+<rect x="1596.361" y="510" width="2.561" height="17" fill="hsl(196,66%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>_int_free (0.16%, 19 samples)</title>
+<rect x="1596.361" y="492" width="2.561" height="17" fill="hsl(36,56%,78%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>EVP_DigestFinal_ex (0.07%, 8 samples)</title>
+<rect x="1598.922" y="510" width="1.078" height="17" fill="hsl(330,65%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+<g><title>[unknown] (0.07%, 8 samples)</title>
+<rect x="1598.922" y="492" width="1.078" height="17" fill="hsl(184,64%,72%)" stroke="#ffffff" stroke-width="0.5"/>
+</g>
+</svg>
